@@ -1,0 +1,48 @@
+name: Weekly Clinical Trials Update
+
+on:
+  schedule: 
+    - cron: "0 15 * * 3"
+  workflow_dispatch:
+
+jobs:
+  run-digest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Get weekly papers
+        env:
+          api_key: ${{ secrets.api_key  }}
+          fieldsOfStudy: ${{ secrets.fieldsOfStudy  }}
+
+        run: python get_papers.py
+
+
+      - name: Notebooklm podcast
+        
+        run: notebook_lm.py
+
+
+
+
+      - name: Send weekly email emial
+        env:
+            GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+            GMAIL_APP_PASSWORD : ${{ secrets.GMAIL_APP_PASSWORD }}
+
+        run: python build_and_send_email.py 

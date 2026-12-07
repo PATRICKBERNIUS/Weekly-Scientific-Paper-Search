@@ -1,0 +1,5 @@
+.env
+.venv
+__pycache__
+sem_schol_search.qmd
+notebooklm.qmd

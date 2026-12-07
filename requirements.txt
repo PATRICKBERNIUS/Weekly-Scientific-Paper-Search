@@ -1,0 +1,11 @@
+requests
+python-dotenv
+python-dateutil
+pandas
+numpy
+langdetect
+pyarrow
+jupyter
+playwright
+chromium
+notebooklm-py
