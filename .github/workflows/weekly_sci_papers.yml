@@ -35,7 +35,7 @@ jobs:
 
       - name: Notebooklm podcast
         
-        run: notebook_lm.py
+        run: python notebook_lm.py
 
 
 
