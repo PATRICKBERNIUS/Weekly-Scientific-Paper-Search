@@ -9,3 +9,4 @@ jupyter
 playwright
 chromium
 notebooklm-py
+scikit-learn
