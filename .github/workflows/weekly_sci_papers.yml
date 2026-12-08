@@ -33,6 +33,12 @@ jobs:
         run: python get_papers.py
 
 
+
+      - name: Notebooklm login
+
+        run: notebooklm login
+
+
       - name: Notebooklm podcast
         
         run: python notebook_lm.py
