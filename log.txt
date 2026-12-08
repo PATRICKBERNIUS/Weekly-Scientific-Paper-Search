@@ -1,0 +1,1849 @@
+Total estimated matches: 418216
+Paper ID: feb1c37f236b1d36c64cd8032d27e3c7aae9b8cb
+Title: SEISMICITY of KAZAKHSTAN and ADJACENT TERRITORIES in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/feb1c37f236b1d36c64cd8032d27e3c7aae9b8cb
+PDF: https://doi.org/10.35540/1818-6254.2026.29.10
+External_id: {'DOI': '10.35540/1818-6254.2026.29.10', 'CorpusId': 297116800}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fe775f3ac5c623adf9ef2b29ae61399e51022c12
+Title: La Chastelaine de Vergi
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fe775f3ac5c623adf9ef2b29ae61399e51022c12
+PDF: 
+External_id: {'DOI': '10.2307/jj.44884066', 'CorpusId': 296635516}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fe5d435b0a567b5ec78f8cca1cbd6aaf03c4e1f3
+Title: BFOA: A Hybrid Meta-Heuristic Algorithm for Scalable and Energy-efficient Task Scheduling in Cloud Environments
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fe5d435b0a567b5ec78f8cca1cbd6aaf03c4e1f3
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-12.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.12', 'CorpusId': 296965921}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fcc09f6e251ce4796cb6f06aa31e7eb211fe056f
+Title: New homes from old offices: a policy framework for office-to-housing conversion
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fcc09f6e251ce4796cb6f06aa31e7eb211fe056f
+PDF: 
+External_id: {'DOI': '10.18408/ahuri7336501', 'CorpusId': 295803375}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f91d9c1a64dd6c398baa60289e61bd3267bbe51b
+Title: Finite-time super-twisting extended state observer based model-free predictive current control for dual three-phase permanent magnet synchronous motors
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f91d9c1a64dd6c398baa60289e61bd3267bbe51b
+PDF: 
+External_id: {'DOI': '10.1108/compel-06-2026-0316', 'CorpusId': 297245849}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f83d63f836117558acf6d0a7b71d59bf7dc73bf8
+Title: Beyond DNA evidence: investigative decision-making in cold case sexual assaults
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f83d63f836117558acf6d0a7b71d59bf7dc73bf8
+PDF: https://www.emerald.com/jcp/article-pdf/doi/10.1108/JCP-08-2026-0118/12023906/jcp-08-2026-0118en.pdf
+External_id: {'DOI': '10.1108/jcp-08-2026-0118', 'CorpusId': 297232616}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f7d54aef16231250699f88bb9a3d29e20ea84097
+Title: Securing Healthcare Cloud Data with Blockchain Based Hybrid Key Encryption
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f7d54aef16231250699f88bb9a3d29e20ea84097
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-3.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.03', 'CorpusId': 296943597}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f63ee7f0d21bf14b52c069c7632607706d5bd450
+Title: Gait and Dementia Risk in Older Adults.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f63ee7f0d21bf14b52c069c7632607706d5bd450
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218776', 'CorpusId': 295734976, 'PubMed': '43002717'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f5e8dac4bed71f25784f02488b44ef7a7d002476
+Title: Ethical and culturally responsive (Meta)data governance: the potential of TK and BC labels in Sámi digital collections
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f5e8dac4bed71f25784f02488b44ef7a7d002476
+PDF: 
+External_id: {'DOI': '10.1108/jd-08-2026-0564', 'CorpusId': 297247049}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f4f48ef416e1ed33f77d160bb07a635b258caa09
+Title: Get the message: Why ‘just text me back’ can feel like so much effort
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f4f48ef416e1ed33f77d160bb07a635b258caa09
+PDF: https://doi.org/10.51428/tsr.ksuc5337
+External_id: {'DOI': '10.51428/tsr.ksuc5337', 'CorpusId': 296620078}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f31bd62f257a8880169cb8b2238536ee4b4100cb
+Title: Key opinion leader or AI virtual anchor? Manufacturer's live-streaming strategy considering different selling formats
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f31bd62f257a8880169cb8b2238536ee4b4100cb
+PDF: 
+External_id: {'DOI': '10.1108/imds-05-2026-1056', 'CorpusId': 297255574}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f25ff2619a772229a13a3c208ba1656e6da3c43d
+Title: Women's health in India: a multivariate causality analysis using vector auto-regression (VAR) model
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f25ff2619a772229a13a3c208ba1656e6da3c43d
+PDF: 
+External_id: {'DOI': '10.1108/jeas-12-2025-0902', 'CorpusId': 297242110}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f1c09fa9c3de0993b65e88905cacfce6a099ebe6
+Title: KAPAN EARTHQUAKE of JANUARY 16, 2022 with ML=4.8, I0=6 (ARMENIA)
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f1c09fa9c3de0993b65e88905cacfce6a099ebe6
+PDF: https://doi.org/10.35540/1818-6254.2026.29.23
+External_id: {'DOI': '10.35540/1818-6254.2026.29.23', 'CorpusId': 297125167}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f18346f8355e08671a78fdb4ea61393be7a1562c
+Title: [Clinicopathological and molecular characterization of myoepithelioma-like tumors in the male genital region of two cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f18346f8355e08671a78fdb4ea61393be7a1562c
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260415-00274', 'CorpusId': 296860798, 'PubMed': '43119375'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f0382d4458eff79dc2bbe53ee5f148a522bee10b
+Title: The Fiscal Cliff Ahead: A Sectoral Exposure Index for the Expiration of Federal Small Business Relief among Abu Dhabi SMEs
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f0382d4458eff79dc2bbe53ee5f148a522bee10b
+PDF: https://doi.org/10.54878/s1mens55
+External_id: {'DOI': '10.54878/s1mens55', 'CorpusId': 293918989}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: efc995fce49de1052406cc0a42d826670cd3e0a6
+Title: You Don’t Exist
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/efc995fce49de1052406cc0a42d826670cd3e0a6
+PDF: https://doi.org/10.51428/tsr.cxwr2222
+External_id: {'DOI': '10.51428/tsr.cxwr2222', 'CorpusId': 296830374}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ec526ad7a818f4b3deef8c39811c93c4f7f4f9df
+Title: SEISMICITY of YAKUTIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ec526ad7a818f4b3deef8c39811c93c4f7f4f9df
+PDF: https://doi.org/10.35540/1818-6254.2026.29.16
+External_id: {'DOI': '10.35540/1818-6254.2026.29.16', 'CorpusId': 297144500}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ea2d28ce3120173746340bbaddac57117a62d7bb
+Title: The anatomy of public sector employment
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ea2d28ce3120173746340bbaddac57117a62d7bb
+PDF: 
+External_id: {'DOI': '10.1787/371fc385-en', 'CorpusId': 297237292}
+Publication Type: ['CaseReport']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ea0f54bec34a0caf70566225c403cf58df0b7749
+Title: Feminism. Art. Capitalism. by Angela Dimitrakaki
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ea0f54bec34a0caf70566225c403cf58df0b7749
+PDF: https://doi.org/10.51428/tsr.lynz2055
+External_id: {'DOI': '10.51428/tsr.lynz2055', 'CorpusId': 295690646}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e802157b73ca917d2a5e6485c88c59ba4de090ba
+Title: SPECTRAL and SOURCE PARAMETERS of NORTHERN CAUCASUS EARTHQUAKES in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e802157b73ca917d2a5e6485c88c59ba4de090ba
+PDF: https://doi.org/10.35540/1818-6254.2026.29.22
+External_id: {'DOI': '10.35540/1818-6254.2026.29.22', 'CorpusId': 297143905}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e79688f8e4ea2f2c0a51da8a7ea2834d4de3b937
+Title: Design and Development of Efficient Light-Weight Authentication Methods for Resource-Constrained Devices
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e79688f8e4ea2f2c0a51da8a7ea2834d4de3b937
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-5.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.05', 'CorpusId': 296961103}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e6d49cd1e045a50a7aacc1a693034f54aefb59a8
+Title: Slipping Rib Syndrome as a Movement Disorder Mimic.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e6d49cd1e045a50a7aacc1a693034f54aefb59a8
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218623
+External_id: {'DOI': '10.1212/WNL.0000000000218623', 'CorpusId': 295735053, 'PubMed': '43002716'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e6899a76d34a76001ec7568dfa274b99bdfb4a5c
+Title: And the award goes to… How interdisciplinary collaboration led to the accolade of 2025 Article of the Year
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e6899a76d34a76001ec7568dfa274b99bdfb4a5c
+PDF: 
+External_id: {'DOI': '10.51428/tsr.prol1583', 'CorpusId': 296606333}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e5a598581c994f7fef1061c32bf6f366a56a04ce
+Title: Social and emotional learning in rural early childhood: The role of teacher intentionality
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e5a598581c994f7fef1061c32bf6f366a56a04ce
+PDF: https://doi.org/10.4102/sajce.v16i1.2024
+External_id: {'DOI': '10.4102/sajce.v16i1.2024', 'CorpusId': 297248144}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e2437cd06f376962e1d9150f3e4d7eb9a108f505
+Title: BULibAssist: building an agentic AI library assistant with hybrid retrieval-augmented generation and open-source library systems
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e2437cd06f376962e1d9150f3e4d7eb9a108f505
+PDF: 
+External_id: {'DOI': '10.1108/lhtn-11-2026-0248', 'CorpusId': 297247587}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ddf9b205f0bda96223539285ea7cfa25b65346a0
+Title: Prilagoditev v stiski
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ddf9b205f0bda96223539285ea7cfa25b65346a0
+PDF: 
+External_id: {'DOI': '10.54356/prilagoditev_v_stiski', 'CorpusId': 297128484}
+Publication Type: ['Book']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: dd8ef354d85624dcfae9a6181cafa2bf697c2a31
+Title: SEISMICITY of the TERRITORY of BELARUS in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/dd8ef354d85624dcfae9a6181cafa2bf697c2a31
+PDF: https://doi.org/10.35540/1818-6254.2026.29.18
+External_id: {'DOI': '10.35540/1818-6254.2026.29.18', 'CorpusId': 297123546}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: db3d9202d5555b924dedb246cb2388f00d37eae3
+Title: Spatiotemporal Recognition of Kannada Sign Language via Curvilinear-CNN-LSTM Hybrid Modelling for Educational Accessibility
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/db3d9202d5555b924dedb246cb2388f00d37eae3
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-1.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.01', 'CorpusId': 296944864}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: daf2a7da8eda2c1b5b15563b2402688ea5a3c8cd
+Title: Podcasting as a Research Method by Simone Eringfeld
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/daf2a7da8eda2c1b5b15563b2402688ea5a3c8cd
+PDF: https://doi.org/10.51428/tsr.wovn5069
+External_id: {'DOI': '10.51428/tsr.wovn5069', 'CorpusId': 295692393}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: dac7414fcc0afec2b19af6af5a6295b89af929c5
+Title: SEISMICITY of NORTHERN EURASIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/dac7414fcc0afec2b19af6af5a6295b89af929c5
+PDF: https://doi.org/10.35540/1818-6254.2026.29.01
+External_id: {'DOI': '10.35540/1818-6254.2026.29.01', 'CorpusId': 296944344}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: da1b7fd9bc9feb752676128d9dc26e78cbfa226e
+Title: Teaching NeuroImage: Gelsolin Amyloidosis: A Cause of Familial Progressive Facial and Bulbar Palsy.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/da1b7fd9bc9feb752676128d9dc26e78cbfa226e
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218819
+External_id: {'DOI': '10.1212/WNL.0000000000218819', 'CorpusId': 295780314, 'PubMed': '43008263'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d97645c67e3ce71be0a6635289fdc2384b6e83d0
+Title: SEISMICITY of KYRGYZSTAN and UZBEKISTAN in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d97645c67e3ce71be0a6635289fdc2384b6e83d0
+PDF: https://doi.org/10.35540/1818-6254.2026.29.08
+External_id: {'DOI': '10.35540/1818-6254.2026.29.08', 'CorpusId': 297116231}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d9373423ea457d2fa3a52fe257fbd1336c2d320a
+Title: SEISMICITY of the KOPETDAG REGION in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d9373423ea457d2fa3a52fe257fbd1336c2d320a
+PDF: https://doi.org/10.35540/1818-6254.2026.29.07
+External_id: {'DOI': '10.35540/1818-6254.2026.29.07', 'CorpusId': 296939088}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d9335f4ca2b4db16cf9852a69c65840b3c36367f
+Title: Bringing the library to the course: building curriculum-wide course guides in SubjectsPlus at Bennett University
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d9335f4ca2b4db16cf9852a69c65840b3c36367f
+PDF: 
+External_id: {'DOI': '10.1108/lhtn-11-2026-0262', 'CorpusId': 297234634}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d91f9c499740a8d8ef01b921c8ea14d081d249e7
+Title: SEISMICITY of the CRIMEAN-BLACK SEA REGION in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d91f9c499740a8d8ef01b921c8ea14d081d249e7
+PDF: https://doi.org/10.35540/1818-6254.2026.29.03
+External_id: {'DOI': '10.35540/1818-6254.2026.29.03', 'CorpusId': 296947564}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d90c84c4e0bea22e94042e014ad5859ed0b5f361
+Title: SEISMICITY of the BAIKAL REGION and TRANSBAIKALIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d90c84c4e0bea22e94042e014ad5859ed0b5f361
+PDF: https://doi.org/10.35540/1818-6254.2026.29.12
+External_id: {'DOI': '10.35540/1818-6254.2026.29.12', 'CorpusId': 297139998}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d76fbe0e5c32cfe28ead3190ba0fe1efe536ecdb
+Title: Image-Maker in Residence: Who Gets to Be Seen? Photo-performance, self-representation and the decolonial politics of image-making
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d76fbe0e5c32cfe28ead3190ba0fe1efe536ecdb
+PDF: 
+External_id: {'DOI': '10.51428/tsr.yuat2305', 'CorpusId': 296110269}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d6c74f5ff3781de95cb0ff158cb54641ad7b5aa4
+Title: Cerebral Amyloid Angiopathy Brain MRI Boston Criteria v2.0: Are We Ready to Implement Them in the Study of Patients With Alzheimer Disease?
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d6c74f5ff3781de95cb0ff158cb54641ad7b5aa4
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218815', 'CorpusId': 295826862, 'PubMed': '43019496'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d67cb807a02c035e671e01e82235d965e7474fa0
+Title: Ambivalent Activism edited by Akwugo Emejulu, Marlies Kustatscher and Callum McGregor
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d67cb807a02c035e671e01e82235d965e7474fa0
+PDF: 
+External_id: {'DOI': '10.51428/tsr.ionw1879', 'CorpusId': 295701402}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d53a7c85ce0acaa6742a44dacf6dd68cd7ffba43
+Title: Sex, Sociability and the Law in Georgian Bath and Bristol
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d53a7c85ce0acaa6742a44dacf6dd68cd7ffba43
+PDF: 
+External_id: {'DOI': '10.2307/jj.45068802', 'CorpusId': 296634977}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d41024eb4e916433460952498cb8461c1125926b
+Title: Feeling right at home: Driving lessons, radio shows and cups of chai offer Manchester’s migrant women a chance to thrive
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d41024eb4e916433460952498cb8461c1125926b
+PDF: https://doi.org/10.51428/tsr.cbsv2344
+External_id: {'DOI': '10.51428/tsr.cbsv2344', 'CorpusId': 296618840}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d27ce2422882ab1b5f4b608a2c75539d87e43c5a
+Title: Clinical Reasoning: A 69-Year-Old Female Patient With Rapid-Onset Levodopa-Responsive Rest Tremor, Parkinsonism, and Gait Freezing.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d27ce2422882ab1b5f4b608a2c75539d87e43c5a
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218741
+External_id: {'DOI': '10.1212/WNL.0000000000218741', 'CorpusId': 295737193, 'PubMed': '43002714'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d277485877b0e36e2eca35362978b4a9334de91f
+Title: Arabic Hate Speech Detection Using Hybrid Physics-Informed Neural Networks (H-PINNs) on the T-HSAB-A Database
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d277485877b0e36e2eca35362978b4a9334de91f
+PDF: 
+External_id: {'DOI': '10.1520/ssms20250049', 'CorpusId': 297233525}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d1d3aef3f2e0038f92120cfcdcfa30ed81a4e815
+Title: Public support for responsible AI in Indonesia: a theory of planned behaviour perspective on digital governance
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d1d3aef3f2e0038f92120cfcdcfa30ed81a4e815
+PDF: 
+External_id: {'DOI': '10.1108/dprg-06-2026-0427', 'CorpusId': 297234515}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d14a9ea6436647c66b8d6e913b60abaf7d863b64
+Title: SEISMICITY of the ALTAI and SAYAN region in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d14a9ea6436647c66b8d6e913b60abaf7d863b64
+PDF: https://doi.org/10.35540/1818-6254.2026.29.11
+External_id: {'DOI': '10.35540/1818-6254.2026.29.11', 'CorpusId': 297140502}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ce64deaf78b9d81464b2cc92deb1b5612e51826b
+Title: Noble metal-based electrocatalysts for rechargeable zinc–air batteries and their performance
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ce64deaf78b9d81464b2cc92deb1b5612e51826b
+PDF: 
+External_id: {'DOI': '10.1515/revic-2026-0072', 'CorpusId': 297288963}
+Publication Type: ['Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cd60c39b0546a72338d8e49df768f4e4f2e6815f
+Title: A framework for integrating multi-factor authentication to secure electronic health records in South African public hospitals
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cd60c39b0546a72338d8e49df768f4e4f2e6815f
+PDF: https://doi.org/10.4102/sajim.v28i1.2180
+External_id: {'DOI': '10.4102/sajim.v28i1.2180', 'CorpusId': 297237254}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cd3eca9304c29a99330187a98b4d1485e07a8072
+Title: Slope-stabilising pile rows under undrained conditions: analytical and numerical investigation using an effective stress approach
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cd3eca9304c29a99330187a98b4d1485e07a8072
+PDF: 
+External_id: {'DOI': '10.1680/jgeot.25.00762', 'CorpusId': 297246859}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cbe8dc4552162421b1f304518285fc857806cda6
+Title: Overlooked Writings of Sir William Gowers on Neurology in General Practice, Shorthand, and Education.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cbe8dc4552162421b1f304518285fc857806cda6
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218701', 'CorpusId': 295640200, 'PubMed': '42993914'}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c9e45203a3f775c81decd2732e12208f5620ee06
+Title: A randomised controlled trial of a brief online problem-solving intervention for reducing aggression in young adults
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c9e45203a3f775c81decd2732e12208f5620ee06
+PDF: 
+External_id: {'DOI': '10.1108/jacpr-08-2026-1172', 'CorpusId': 297251065}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c89e0aacfa0babd95122cbbfc2ca8404dc28f023
+Title: When Systems Talk-Measuring Neurology Care in the Digital Era: Emerging Issues in Neurology.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c89e0aacfa0babd95122cbbfc2ca8404dc28f023
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218684', 'CorpusId': 295826216, 'PubMed': '43019493'}
+Publication Type: ['Review', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c68032792af431f3c6e884d8a6f7862a09b4407e
+Title: The Kitchen of Joy
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c68032792af431f3c6e884d8a6f7862a09b4407e
+PDF: 
+External_id: {'DOI': '10.51428/tsr.mzco5349', 'CorpusId': 296164502}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c5538f75197bff841f01b5a965c392b2e2e77af1
+Title: Green HRM, employee engagement and performance management: explaining organisational citizenship behaviour for the environment in the textile sector
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c5538f75197bff841f01b5a965c392b2e2e77af1
+PDF: 
+External_id: {'DOI': '10.1108/ijoa-04-2026-6783', 'CorpusId': 297242359}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c38f25026a5844020ea0bcec5a1e3881dc5ebe78
+Title: REFINEMENT OF THE ENERGY RATING OF EARTHQUAKES FOR THE LOCAL SEISMOLOGICAL NETWORK IN SOUTHERN SAKHALIN ISLAND
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c38f25026a5844020ea0bcec5a1e3881dc5ebe78
+PDF: https://doi.org/10.35540/1818-6254.2026.29.32
+External_id: {'DOI': '10.35540/1818-6254.2026.29.32', 'CorpusId': 297142974}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c29471485cc763c253b87175a194a4be3739acc9
+Title: [Updates in the 6th edition of the WHO classification of digestive system tumours: an interpretation of colorectal tumours].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c29471485cc763c253b87175a194a4be3739acc9
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260914-00655', 'CorpusId': 296754753, 'PubMed': '43119364'}
+Publication Type: ['Review', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c0d66971bf83cce1d033cd0774895866d567edd4
+Title: Frequency-Specific Thalamocortical Network Dynamics During Focal Seizures in Humans.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c0d66971bf83cce1d033cd0774895866d567edd4
+PDF: https://www.medrxiv.org/content/medrxiv/early/2026/02/04/2026.02.03.26345480.full.pdf
+External_id: {'DOI': '10.1212/WNL.0000000000218737', 'CorpusId': 295931432, 'PubMed': '43038493'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c03985a798f31648f70d655572416e6041c84b8b
+Title: Minimum capital requirements and business dynamism
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c03985a798f31648f70d655572416e6041c84b8b
+PDF: 
+External_id: {'DOI': '10.1787/865c0780-en', 'CorpusId': 297243661}
+Publication Type: ['CaseReport']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bf2343f9f2ef27ebbfe4e010266160cb7d6d4775
+Title: Age-Dependent Nonlinear Association Between Gait Impairment and Incident Dementia.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bf2343f9f2ef27ebbfe4e010266160cb7d6d4775
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218711', 'CorpusId': 295735739, 'PubMed': '43002715'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bef1b03104afa21c7e1e597b87c56c21a060ce56
+Title: Ensuring adequate representation and balanced participation of stakeholders in transdisciplinary research: lessons from a food system transformation project
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bef1b03104afa21c7e1e597b87c56c21a060ce56
+PDF: https://doi.org/10.14324/rfa.10.1.19
+External_id: {'DOI': '10.14324/rfa.10.1.19', 'CorpusId': 296335320}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bd95afbd8cbb9788cc9c10d73039b0dde10b41b6
+Title: Trauma Industrial Complex by Darren McGarvey
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bd95afbd8cbb9788cc9c10d73039b0dde10b41b6
+PDF: 
+External_id: {'DOI': '10.51428/tsr.qnyo8797', 'CorpusId': 295704688}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bcf5a2fca5ecbb6a7c449bc242786f8ecf9a9070
+Title: Enhancing the Classification Accuracy by Using Multi-resolution Proximity Graph Classifier
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bcf5a2fca5ecbb6a7c449bc242786f8ecf9a9070
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-6.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.06', 'CorpusId': 296964396}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bac89468db74fab2e7cd7f6aec52d774a66467cb
+Title: SEISMICITY of the CARPATHIANS in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bac89468db74fab2e7cd7f6aec52d774a66467cb
+PDF: https://doi.org/10.35540/1818-6254.2026.29.02
+External_id: {'DOI': '10.35540/1818-6254.2026.29.02', 'CorpusId': 296954164}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: baa02a595071db25a18398041f7019c036b01f38
+Title: Pearls & Oy-sters: Anti-GABAA Receptor Encephalitis Presenting as Fulminant Hemicerebellitis in a 5-Year-Old Girl.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/baa02a595071db25a18398041f7019c036b01f38
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218778
+External_id: {'DOI': '10.1212/WNL.0000000000218778', 'CorpusId': 295734622, 'PubMed': '43002719'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ba3b66db4a11a14085c7a75d631ce8159d1dec10
+Title: Beyond treaty silence: coordinating liability and arbitral jurisdiction in multimodal transport disputes
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ba3b66db4a11a14085c7a75d631ce8159d1dec10
+PDF: 
+External_id: {'DOI': '10.1108/jitlp-09-2026-0157', 'CorpusId': 297241502}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b947f735cd2268b4b6c2fcc3b2baf6b8436ebaf2
+Title: [Clinicopathological analysis of primary serous cavity lymphoma: a cytological diagnostic approach in a study of six cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b947f735cd2268b4b6c2fcc3b2baf6b8436ebaf2
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260623-00469', 'CorpusId': 296756335, 'PubMed': '43119373'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b846122cf9bfb01a6d4105bc4d99c042c321efe0
+Title: QVIB: Quantum Variational Information Bottleneck for Bandwidth-Constrained Point Cloud Perception
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b846122cf9bfb01a6d4105bc4d99c042c321efe0
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-11.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.11', 'CorpusId': 296958956}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b75567a30f8e0bab0f5e2a705981c8c3746e79fa
+Title: BAVRIAN EARTHQUAKE of FEBRUARY 13, 2022 with ML=5.4, I0=7–8 (Armenia)
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b75567a30f8e0bab0f5e2a705981c8c3746e79fa
+PDF: https://doi.org/10.35540/1818-6254.2026.29.25
+External_id: {'DOI': '10.35540/1818-6254.2026.29.25', 'CorpusId': 297143226}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b6e06bfb8ef91a7a23925eae90f66217c61ef231
+Title: Da Capo: A Life in Music
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b6e06bfb8ef91a7a23925eae90f66217c61ef231
+PDF: 
+External_id: {'DOI': '10.2307/jj.45068807', 'CorpusId': 296109534}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b6bd51ef32957d81317493b1cc54f928175eb815
+Title: Building and Utilizing the Medical Quality and Safety Information Supervision Platform at Shanghai Municipal Hospital.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b6bd51ef32957d81317493b1cc54f928175eb815
+PDF: 
+External_id: {'DOI': '10.1097/PTS.0000000000001617', 'CorpusId': 297302185, 'PubMed': '43146903'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b527ae9f7deb971af62659755a95b9f8210b5cd2
+Title: From Research Cohorts to Clinical Practice: Bringing Alzheimer Disease Genetic and Biomarker Discoveries Into the Memory Clinic.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b527ae9f7deb971af62659755a95b9f8210b5cd2
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218748', 'CorpusId': 295932209, 'PubMed': '43038494'}
+Publication Type: ['JournalArticle', 'Editorial']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b5048fa4a3320c44de02403bcc267ac0bbb132b3
+Title: Teaching Video NeuroImage: Posture-Dependent Hypernasal Dysarthria With Velopharyngeal Insufficiency in Myasthenia Gravis.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b5048fa4a3320c44de02403bcc267ac0bbb132b3
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218744
+External_id: {'DOI': '10.1212/WNL.0000000000218744', 'CorpusId': 297152459, 'PubMed': '42993912'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b4d5870934ca368e233f59bc733b73b557021b95
+Title: Silence speaks volumes: Why does academia fail to articulate the truth about genocide in Gaza?
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b4d5870934ca368e233f59bc733b73b557021b95
+PDF: https://doi.org/10.51428/tsr.qedy4077
+External_id: {'DOI': '10.51428/tsr.qedy4077', 'CorpusId': 296579340}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b39051589b3b78a391e562a2f274401c503e50b7
+Title: [Congenital disorders of glycosylation associated liver diseases: a clinicopathological and molecular genetic analysis of thirteen cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b39051589b3b78a391e562a2f274401c503e50b7
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260407-00250', 'CorpusId': 296757624, 'PubMed': '43119368'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b2dc92540178116cee5fb347fdb12d2bca942b48
+Title: Toward Personalized Sex-Informed Management of Blood Pressure After Stroke Thrombectomy Reperfusion.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b2dc92540178116cee5fb347fdb12d2bca942b48
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218753', 'CorpusId': 295740497, 'PubMed': '43002712'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b241091b0c717f65cb141b2388a12a97597fd18c
+Title: Toward a Biology-Driven Diagnosis of Multiple Sclerosis: What the 2024 McDonald Criteria Mean for Radiologically Isolated Syndrome.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b241091b0c717f65cb141b2388a12a97597fd18c
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218758', 'CorpusId': 295627783, 'PubMed': '42987242'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b1694fcd3a8a4b35e7bc7ed944d77cf1fad3d9a5
+Title: Residual-balanced transfer learning for natural convection using smart-weight transfer in physics-informed neural networks
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b1694fcd3a8a4b35e7bc7ed944d77cf1fad3d9a5
+PDF: 
+External_id: {'DOI': '10.1108/hff-06-2026-0788', 'CorpusId': 297241898}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b0928958c344052b585c372faed83a2e23937a1e
+Title: Everything but the Kitchen Sink
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 1
+URL: https://www.semanticscholar.org/paper/b0928958c344052b585c372faed83a2e23937a1e
+PDF: 
+External_id: {'DOI': '10.5840/adc202121096', 'CorpusId': 133040973}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: af943f2b149226f39df573eb520a4d5d305385fd
+Title: [Clinicopathological characteristics of four cases of adult-onset isolated Langerhans cell histiocytosis of center nervous system].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/af943f2b149226f39df573eb520a4d5d305385fd
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260401-00234', 'CorpusId': 296757235, 'PubMed': '43119376'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: aea8ec4a07073c7ec4a4db077b079505f2c8bfd0
+Title: Primary peritoneal serous carcinoma (PPSC) treated with cytoreductive surgery (CRS) and HIPEC: a multicenter analysis from the peritoneal surface malignancies SICO (Italian Society of Surgical Oncology) Oncoteam
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/aea8ec4a07073c7ec4a4db077b079505f2c8bfd0
+PDF: 
+External_id: {'DOI': '10.1515/pp-2026-0007', 'CorpusId': 297288961}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: acfd82f5cdfdc18cb8586071085d5e4330126a01
+Title: Diabetic Striatopathy With Dentate Nucleus Involvement in a Child.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/acfd82f5cdfdc18cb8586071085d5e4330126a01
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218734
+External_id: {'DOI': '10.1212/WNL.0000000000218734', 'CorpusId': 295639758, 'PubMed': '42993915'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ac545cd24ccaaffbea59f3a534bae32c7f66936e
+Title: Optimizing Smart Agriculture with IoT-Driven Crop Recommendation, Monitoring and Resource Management System for Sustainable Cultivated Practices
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ac545cd24ccaaffbea59f3a534bae32c7f66936e
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-7.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.07', 'CorpusId': 296937833}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ac3b3046230826caa0fcdbe4268e12420e7e882c
+Title: How Empathy, Psychological Resilience, and Peer Relationships Influence Nursing Students' Prosocial Behavior: A Multicenter Longitudinal Study.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ac3b3046230826caa0fcdbe4268e12420e7e882c
+PDF: 
+External_id: {'DOI': '10.3928/01484834-20261001-04', 'CorpusId': 297178517, 'PubMed': '43138651'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: a8e6267b7d7fe912a8be8c15313af8ef34d699b6
+Traceback (most recent call last):
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\get_papers.py", line 10, in <module>
+    new_papers = get_bulk_papers(queries=[""], max_iters=2000)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\semantic_api_functions.py", line 112, in get_bulk_papers
+    print(f"Title: {title}")
+  File "C:\Users\patbe\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u03b1' in position 40: character maps to <undefined>
+'notebooklm' is not recognized as an internal or external command,
+operable program or batch file.
+Traceback (most recent call last):
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\notebook_lm.py", line 3, in <module>
+    from notebooklm import NotebookLMClient, AudioLength, AudioFormat
+ModuleNotFoundError: No module named 'notebooklm'
+Recent Papers email sent!
+Total estimated matches: 418217
+Paper ID: feb1c37f236b1d36c64cd8032d27e3c7aae9b8cb
+Title: SEISMICITY of KAZAKHSTAN and ADJACENT TERRITORIES in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/feb1c37f236b1d36c64cd8032d27e3c7aae9b8cb
+PDF: https://doi.org/10.35540/1818-6254.2026.29.10
+External_id: {'DOI': '10.35540/1818-6254.2026.29.10', 'CorpusId': 297116800}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fe775f3ac5c623adf9ef2b29ae61399e51022c12
+Title: La Chastelaine de Vergi
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fe775f3ac5c623adf9ef2b29ae61399e51022c12
+PDF: 
+External_id: {'DOI': '10.2307/jj.44884066', 'CorpusId': 296635516}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fe5d435b0a567b5ec78f8cca1cbd6aaf03c4e1f3
+Title: BFOA: A Hybrid Meta-Heuristic Algorithm for Scalable and Energy-efficient Task Scheduling in Cloud Environments
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fe5d435b0a567b5ec78f8cca1cbd6aaf03c4e1f3
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-12.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.12', 'CorpusId': 296965921}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: fcc09f6e251ce4796cb6f06aa31e7eb211fe056f
+Title: New homes from old offices: a policy framework for office-to-housing conversion
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/fcc09f6e251ce4796cb6f06aa31e7eb211fe056f
+PDF: 
+External_id: {'DOI': '10.18408/ahuri7336501', 'CorpusId': 295803375}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f91d9c1a64dd6c398baa60289e61bd3267bbe51b
+Title: Finite-time super-twisting extended state observer based model-free predictive current control for dual three-phase permanent magnet synchronous motors
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f91d9c1a64dd6c398baa60289e61bd3267bbe51b
+PDF: 
+External_id: {'DOI': '10.1108/compel-06-2026-0316', 'CorpusId': 297245849}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f83d63f836117558acf6d0a7b71d59bf7dc73bf8
+Title: Beyond DNA evidence: investigative decision-making in cold case sexual assaults
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f83d63f836117558acf6d0a7b71d59bf7dc73bf8
+PDF: https://www.emerald.com/jcp/article-pdf/doi/10.1108/JCP-08-2026-0118/12023906/jcp-08-2026-0118en.pdf
+External_id: {'DOI': '10.1108/jcp-08-2026-0118', 'CorpusId': 297232616}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f7d54aef16231250699f88bb9a3d29e20ea84097
+Title: Securing Healthcare Cloud Data with Blockchain Based Hybrid Key Encryption
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f7d54aef16231250699f88bb9a3d29e20ea84097
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-3.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.03', 'CorpusId': 296943597}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f63ee7f0d21bf14b52c069c7632607706d5bd450
+Title: Gait and Dementia Risk in Older Adults.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f63ee7f0d21bf14b52c069c7632607706d5bd450
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218776', 'CorpusId': 295734976, 'PubMed': '43002717'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f5e8dac4bed71f25784f02488b44ef7a7d002476
+Title: Ethical and culturally responsive (Meta)data governance: the potential of TK and BC labels in Sámi digital collections
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f5e8dac4bed71f25784f02488b44ef7a7d002476
+PDF: 
+External_id: {'DOI': '10.1108/jd-08-2026-0564', 'CorpusId': 297247049}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f4f48ef416e1ed33f77d160bb07a635b258caa09
+Title: Get the message: Why ‘just text me back’ can feel like so much effort
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f4f48ef416e1ed33f77d160bb07a635b258caa09
+PDF: https://doi.org/10.51428/tsr.ksuc5337
+External_id: {'DOI': '10.51428/tsr.ksuc5337', 'CorpusId': 296620078}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f31bd62f257a8880169cb8b2238536ee4b4100cb
+Title: Key opinion leader or AI virtual anchor? Manufacturer's live-streaming strategy considering different selling formats
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f31bd62f257a8880169cb8b2238536ee4b4100cb
+PDF: 
+External_id: {'DOI': '10.1108/imds-05-2026-1056', 'CorpusId': 297255574}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f25ff2619a772229a13a3c208ba1656e6da3c43d
+Title: Women's health in India: a multivariate causality analysis using vector auto-regression (VAR) model
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f25ff2619a772229a13a3c208ba1656e6da3c43d
+PDF: 
+External_id: {'DOI': '10.1108/jeas-12-2025-0902', 'CorpusId': 297242110}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f1c09fa9c3de0993b65e88905cacfce6a099ebe6
+Title: KAPAN EARTHQUAKE of JANUARY 16, 2022 with ML=4.8, I0=6 (ARMENIA)
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f1c09fa9c3de0993b65e88905cacfce6a099ebe6
+PDF: https://doi.org/10.35540/1818-6254.2026.29.23
+External_id: {'DOI': '10.35540/1818-6254.2026.29.23', 'CorpusId': 297125167}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f18346f8355e08671a78fdb4ea61393be7a1562c
+Title: [Clinicopathological and molecular characterization of myoepithelioma-like tumors in the male genital region of two cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f18346f8355e08671a78fdb4ea61393be7a1562c
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260415-00274', 'CorpusId': 296860798, 'PubMed': '43119375'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: f0382d4458eff79dc2bbe53ee5f148a522bee10b
+Title: The Fiscal Cliff Ahead: A Sectoral Exposure Index for the Expiration of Federal Small Business Relief among Abu Dhabi SMEs
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/f0382d4458eff79dc2bbe53ee5f148a522bee10b
+PDF: https://doi.org/10.54878/s1mens55
+External_id: {'DOI': '10.54878/s1mens55', 'CorpusId': 293918989}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: efc995fce49de1052406cc0a42d826670cd3e0a6
+Title: You Don’t Exist
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/efc995fce49de1052406cc0a42d826670cd3e0a6
+PDF: https://doi.org/10.51428/tsr.cxwr2222
+External_id: {'DOI': '10.51428/tsr.cxwr2222', 'CorpusId': 296830374}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ec526ad7a818f4b3deef8c39811c93c4f7f4f9df
+Title: SEISMICITY of YAKUTIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ec526ad7a818f4b3deef8c39811c93c4f7f4f9df
+PDF: https://doi.org/10.35540/1818-6254.2026.29.16
+External_id: {'DOI': '10.35540/1818-6254.2026.29.16', 'CorpusId': 297144500}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ea2d28ce3120173746340bbaddac57117a62d7bb
+Title: The anatomy of public sector employment
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ea2d28ce3120173746340bbaddac57117a62d7bb
+PDF: 
+External_id: {'DOI': '10.1787/371fc385-en', 'CorpusId': 297237292}
+Publication Type: ['CaseReport']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ea0f54bec34a0caf70566225c403cf58df0b7749
+Title: Feminism. Art. Capitalism. by Angela Dimitrakaki
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ea0f54bec34a0caf70566225c403cf58df0b7749
+PDF: https://doi.org/10.51428/tsr.lynz2055
+External_id: {'DOI': '10.51428/tsr.lynz2055', 'CorpusId': 295690646}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e802157b73ca917d2a5e6485c88c59ba4de090ba
+Title: SPECTRAL and SOURCE PARAMETERS of NORTHERN CAUCASUS EARTHQUAKES in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e802157b73ca917d2a5e6485c88c59ba4de090ba
+PDF: https://doi.org/10.35540/1818-6254.2026.29.22
+External_id: {'DOI': '10.35540/1818-6254.2026.29.22', 'CorpusId': 297143905}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e79688f8e4ea2f2c0a51da8a7ea2834d4de3b937
+Title: Design and Development of Efficient Light-Weight Authentication Methods for Resource-Constrained Devices
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e79688f8e4ea2f2c0a51da8a7ea2834d4de3b937
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-5.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.05', 'CorpusId': 296961103}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e6d49cd1e045a50a7aacc1a693034f54aefb59a8
+Title: Slipping Rib Syndrome as a Movement Disorder Mimic.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e6d49cd1e045a50a7aacc1a693034f54aefb59a8
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218623
+External_id: {'DOI': '10.1212/WNL.0000000000218623', 'CorpusId': 295735053, 'PubMed': '43002716'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e6899a76d34a76001ec7568dfa274b99bdfb4a5c
+Title: And the award goes to… How interdisciplinary collaboration led to the accolade of 2025 Article of the Year
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e6899a76d34a76001ec7568dfa274b99bdfb4a5c
+PDF: 
+External_id: {'DOI': '10.51428/tsr.prol1583', 'CorpusId': 296606333}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e5a598581c994f7fef1061c32bf6f366a56a04ce
+Title: Social and emotional learning in rural early childhood: The role of teacher intentionality
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e5a598581c994f7fef1061c32bf6f366a56a04ce
+PDF: https://doi.org/10.4102/sajce.v16i1.2024
+External_id: {'DOI': '10.4102/sajce.v16i1.2024', 'CorpusId': 297248144}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: e2437cd06f376962e1d9150f3e4d7eb9a108f505
+Title: BULibAssist: building an agentic AI library assistant with hybrid retrieval-augmented generation and open-source library systems
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/e2437cd06f376962e1d9150f3e4d7eb9a108f505
+PDF: 
+External_id: {'DOI': '10.1108/lhtn-11-2026-0248', 'CorpusId': 297247587}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ddf9b205f0bda96223539285ea7cfa25b65346a0
+Title: Prilagoditev v stiski
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ddf9b205f0bda96223539285ea7cfa25b65346a0
+PDF: 
+External_id: {'DOI': '10.54356/prilagoditev_v_stiski', 'CorpusId': 297128484}
+Publication Type: ['Book']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: dd8ef354d85624dcfae9a6181cafa2bf697c2a31
+Title: SEISMICITY of the TERRITORY of BELARUS in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/dd8ef354d85624dcfae9a6181cafa2bf697c2a31
+PDF: https://doi.org/10.35540/1818-6254.2026.29.18
+External_id: {'DOI': '10.35540/1818-6254.2026.29.18', 'CorpusId': 297123546}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: db3d9202d5555b924dedb246cb2388f00d37eae3
+Title: Spatiotemporal Recognition of Kannada Sign Language via Curvilinear-CNN-LSTM Hybrid Modelling for Educational Accessibility
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/db3d9202d5555b924dedb246cb2388f00d37eae3
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-1.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.01', 'CorpusId': 296944864}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: daf2a7da8eda2c1b5b15563b2402688ea5a3c8cd
+Title: Podcasting as a Research Method by Simone Eringfeld
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/daf2a7da8eda2c1b5b15563b2402688ea5a3c8cd
+PDF: https://doi.org/10.51428/tsr.wovn5069
+External_id: {'DOI': '10.51428/tsr.wovn5069', 'CorpusId': 295692393}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: dac7414fcc0afec2b19af6af5a6295b89af929c5
+Title: SEISMICITY of NORTHERN EURASIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/dac7414fcc0afec2b19af6af5a6295b89af929c5
+PDF: https://doi.org/10.35540/1818-6254.2026.29.01
+External_id: {'DOI': '10.35540/1818-6254.2026.29.01', 'CorpusId': 296944344}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: da1b7fd9bc9feb752676128d9dc26e78cbfa226e
+Title: Teaching NeuroImage: Gelsolin Amyloidosis: A Cause of Familial Progressive Facial and Bulbar Palsy.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/da1b7fd9bc9feb752676128d9dc26e78cbfa226e
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218819
+External_id: {'DOI': '10.1212/WNL.0000000000218819', 'CorpusId': 295780314, 'PubMed': '43008263'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d97645c67e3ce71be0a6635289fdc2384b6e83d0
+Title: SEISMICITY of KYRGYZSTAN and UZBEKISTAN in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d97645c67e3ce71be0a6635289fdc2384b6e83d0
+PDF: https://doi.org/10.35540/1818-6254.2026.29.08
+External_id: {'DOI': '10.35540/1818-6254.2026.29.08', 'CorpusId': 297116231}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d9373423ea457d2fa3a52fe257fbd1336c2d320a
+Title: SEISMICITY of the KOPETDAG REGION in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d9373423ea457d2fa3a52fe257fbd1336c2d320a
+PDF: https://doi.org/10.35540/1818-6254.2026.29.07
+External_id: {'DOI': '10.35540/1818-6254.2026.29.07', 'CorpusId': 296939088}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d9335f4ca2b4db16cf9852a69c65840b3c36367f
+Title: Bringing the library to the course: building curriculum-wide course guides in SubjectsPlus at Bennett University
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d9335f4ca2b4db16cf9852a69c65840b3c36367f
+PDF: 
+External_id: {'DOI': '10.1108/lhtn-11-2026-0262', 'CorpusId': 297234634}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d91f9c499740a8d8ef01b921c8ea14d081d249e7
+Title: SEISMICITY of the CRIMEAN-BLACK SEA REGION in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d91f9c499740a8d8ef01b921c8ea14d081d249e7
+PDF: https://doi.org/10.35540/1818-6254.2026.29.03
+External_id: {'DOI': '10.35540/1818-6254.2026.29.03', 'CorpusId': 296947564}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d90c84c4e0bea22e94042e014ad5859ed0b5f361
+Title: SEISMICITY of the BAIKAL REGION and TRANSBAIKALIA in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d90c84c4e0bea22e94042e014ad5859ed0b5f361
+PDF: https://doi.org/10.35540/1818-6254.2026.29.12
+External_id: {'DOI': '10.35540/1818-6254.2026.29.12', 'CorpusId': 297139998}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d76fbe0e5c32cfe28ead3190ba0fe1efe536ecdb
+Title: Image-Maker in Residence: Who Gets to Be Seen? Photo-performance, self-representation and the decolonial politics of image-making
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d76fbe0e5c32cfe28ead3190ba0fe1efe536ecdb
+PDF: 
+External_id: {'DOI': '10.51428/tsr.yuat2305', 'CorpusId': 296110269}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d6c74f5ff3781de95cb0ff158cb54641ad7b5aa4
+Title: Cerebral Amyloid Angiopathy Brain MRI Boston Criteria v2.0: Are We Ready to Implement Them in the Study of Patients With Alzheimer Disease?
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d6c74f5ff3781de95cb0ff158cb54641ad7b5aa4
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218815', 'CorpusId': 295826862, 'PubMed': '43019496'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d67cb807a02c035e671e01e82235d965e7474fa0
+Title: Ambivalent Activism edited by Akwugo Emejulu, Marlies Kustatscher and Callum McGregor
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d67cb807a02c035e671e01e82235d965e7474fa0
+PDF: 
+External_id: {'DOI': '10.51428/tsr.ionw1879', 'CorpusId': 295701402}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d53a7c85ce0acaa6742a44dacf6dd68cd7ffba43
+Title: Sex, Sociability and the Law in Georgian Bath and Bristol
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d53a7c85ce0acaa6742a44dacf6dd68cd7ffba43
+PDF: 
+External_id: {'DOI': '10.2307/jj.45068802', 'CorpusId': 296634977}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d41024eb4e916433460952498cb8461c1125926b
+Title: Feeling right at home: Driving lessons, radio shows and cups of chai offer Manchester’s migrant women a chance to thrive
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d41024eb4e916433460952498cb8461c1125926b
+PDF: https://doi.org/10.51428/tsr.cbsv2344
+External_id: {'DOI': '10.51428/tsr.cbsv2344', 'CorpusId': 296618840}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d27ce2422882ab1b5f4b608a2c75539d87e43c5a
+Title: Clinical Reasoning: A 69-Year-Old Female Patient With Rapid-Onset Levodopa-Responsive Rest Tremor, Parkinsonism, and Gait Freezing.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d27ce2422882ab1b5f4b608a2c75539d87e43c5a
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218741
+External_id: {'DOI': '10.1212/WNL.0000000000218741', 'CorpusId': 295737193, 'PubMed': '43002714'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d277485877b0e36e2eca35362978b4a9334de91f
+Title: Arabic Hate Speech Detection Using Hybrid Physics-Informed Neural Networks (H-PINNs) on the T-HSAB-A Database
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d277485877b0e36e2eca35362978b4a9334de91f
+PDF: 
+External_id: {'DOI': '10.1520/ssms20250049', 'CorpusId': 297233525}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d1d3aef3f2e0038f92120cfcdcfa30ed81a4e815
+Title: Public support for responsible AI in Indonesia: a theory of planned behaviour perspective on digital governance
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d1d3aef3f2e0038f92120cfcdcfa30ed81a4e815
+PDF: 
+External_id: {'DOI': '10.1108/dprg-06-2026-0427', 'CorpusId': 297234515}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: d14a9ea6436647c66b8d6e913b60abaf7d863b64
+Title: SEISMICITY of the ALTAI and SAYAN region in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/d14a9ea6436647c66b8d6e913b60abaf7d863b64
+PDF: https://doi.org/10.35540/1818-6254.2026.29.11
+External_id: {'DOI': '10.35540/1818-6254.2026.29.11', 'CorpusId': 297140502}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ce64deaf78b9d81464b2cc92deb1b5612e51826b
+Title: Noble metal-based electrocatalysts for rechargeable zinc–air batteries and their performance
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ce64deaf78b9d81464b2cc92deb1b5612e51826b
+PDF: 
+External_id: {'DOI': '10.1515/revic-2026-0072', 'CorpusId': 297288963}
+Publication Type: ['Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cd60c39b0546a72338d8e49df768f4e4f2e6815f
+Title: A framework for integrating multi-factor authentication to secure electronic health records in South African public hospitals
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cd60c39b0546a72338d8e49df768f4e4f2e6815f
+PDF: https://doi.org/10.4102/sajim.v28i1.2180
+External_id: {'DOI': '10.4102/sajim.v28i1.2180', 'CorpusId': 297237254}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cd3eca9304c29a99330187a98b4d1485e07a8072
+Title: Slope-stabilising pile rows under undrained conditions: analytical and numerical investigation using an effective stress approach
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cd3eca9304c29a99330187a98b4d1485e07a8072
+PDF: 
+External_id: {'DOI': '10.1680/jgeot.25.00762', 'CorpusId': 297246859}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: cbe8dc4552162421b1f304518285fc857806cda6
+Title: Overlooked Writings of Sir William Gowers on Neurology in General Practice, Shorthand, and Education.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/cbe8dc4552162421b1f304518285fc857806cda6
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218701', 'CorpusId': 295640200, 'PubMed': '42993914'}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c9e45203a3f775c81decd2732e12208f5620ee06
+Title: A randomised controlled trial of a brief online problem-solving intervention for reducing aggression in young adults
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c9e45203a3f775c81decd2732e12208f5620ee06
+PDF: 
+External_id: {'DOI': '10.1108/jacpr-08-2026-1172', 'CorpusId': 297251065}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c89e0aacfa0babd95122cbbfc2ca8404dc28f023
+Title: When Systems Talk-Measuring Neurology Care in the Digital Era: Emerging Issues in Neurology.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c89e0aacfa0babd95122cbbfc2ca8404dc28f023
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218684', 'CorpusId': 295826216, 'PubMed': '43019493'}
+Publication Type: ['Review', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c68032792af431f3c6e884d8a6f7862a09b4407e
+Title: The Kitchen of Joy
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c68032792af431f3c6e884d8a6f7862a09b4407e
+PDF: 
+External_id: {'DOI': '10.51428/tsr.mzco5349', 'CorpusId': 296164502}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c5538f75197bff841f01b5a965c392b2e2e77af1
+Title: Green HRM, employee engagement and performance management: explaining organisational citizenship behaviour for the environment in the textile sector
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c5538f75197bff841f01b5a965c392b2e2e77af1
+PDF: 
+External_id: {'DOI': '10.1108/ijoa-04-2026-6783', 'CorpusId': 297242359}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c38f25026a5844020ea0bcec5a1e3881dc5ebe78
+Title: REFINEMENT OF THE ENERGY RATING OF EARTHQUAKES FOR THE LOCAL SEISMOLOGICAL NETWORK IN SOUTHERN SAKHALIN ISLAND
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c38f25026a5844020ea0bcec5a1e3881dc5ebe78
+PDF: https://doi.org/10.35540/1818-6254.2026.29.32
+External_id: {'DOI': '10.35540/1818-6254.2026.29.32', 'CorpusId': 297142974}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c29471485cc763c253b87175a194a4be3739acc9
+Title: [Updates in the 6th edition of the WHO classification of digestive system tumours: an interpretation of colorectal tumours].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c29471485cc763c253b87175a194a4be3739acc9
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260914-00655', 'CorpusId': 296754753, 'PubMed': '43119364'}
+Publication Type: ['Review', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c0d66971bf83cce1d033cd0774895866d567edd4
+Title: Frequency-Specific Thalamocortical Network Dynamics During Focal Seizures in Humans.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c0d66971bf83cce1d033cd0774895866d567edd4
+PDF: https://www.medrxiv.org/content/medrxiv/early/2026/02/04/2026.02.03.26345480.full.pdf
+External_id: {'DOI': '10.1212/WNL.0000000000218737', 'CorpusId': 295931432, 'PubMed': '43038493'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: c03985a798f31648f70d655572416e6041c84b8b
+Title: Minimum capital requirements and business dynamism
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/c03985a798f31648f70d655572416e6041c84b8b
+PDF: 
+External_id: {'DOI': '10.1787/865c0780-en', 'CorpusId': 297243661}
+Publication Type: ['CaseReport']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bf2343f9f2ef27ebbfe4e010266160cb7d6d4775
+Title: Age-Dependent Nonlinear Association Between Gait Impairment and Incident Dementia.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bf2343f9f2ef27ebbfe4e010266160cb7d6d4775
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218711', 'CorpusId': 295735739, 'PubMed': '43002715'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bef1b03104afa21c7e1e597b87c56c21a060ce56
+Title: Ensuring adequate representation and balanced participation of stakeholders in transdisciplinary research: lessons from a food system transformation project
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bef1b03104afa21c7e1e597b87c56c21a060ce56
+PDF: https://doi.org/10.14324/rfa.10.1.19
+External_id: {'DOI': '10.14324/rfa.10.1.19', 'CorpusId': 296335320}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bd95afbd8cbb9788cc9c10d73039b0dde10b41b6
+Title: Trauma Industrial Complex by Darren McGarvey
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bd95afbd8cbb9788cc9c10d73039b0dde10b41b6
+PDF: 
+External_id: {'DOI': '10.51428/tsr.qnyo8797', 'CorpusId': 295704688}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bcf5a2fca5ecbb6a7c449bc242786f8ecf9a9070
+Title: Enhancing the Classification Accuracy by Using Multi-resolution Proximity Graph Classifier
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bcf5a2fca5ecbb6a7c449bc242786f8ecf9a9070
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-6.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.06', 'CorpusId': 296964396}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: bac89468db74fab2e7cd7f6aec52d774a66467cb
+Title: SEISMICITY of the CARPATHIANS in 2022
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/bac89468db74fab2e7cd7f6aec52d774a66467cb
+PDF: https://doi.org/10.35540/1818-6254.2026.29.02
+External_id: {'DOI': '10.35540/1818-6254.2026.29.02', 'CorpusId': 296954164}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: baa02a595071db25a18398041f7019c036b01f38
+Title: Pearls & Oy-sters: Anti-GABAA Receptor Encephalitis Presenting as Fulminant Hemicerebellitis in a 5-Year-Old Girl.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/baa02a595071db25a18398041f7019c036b01f38
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218778
+External_id: {'DOI': '10.1212/WNL.0000000000218778', 'CorpusId': 295734622, 'PubMed': '43002719'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ba3b66db4a11a14085c7a75d631ce8159d1dec10
+Title: Beyond treaty silence: coordinating liability and arbitral jurisdiction in multimodal transport disputes
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ba3b66db4a11a14085c7a75d631ce8159d1dec10
+PDF: 
+External_id: {'DOI': '10.1108/jitlp-09-2026-0157', 'CorpusId': 297241502}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b947f735cd2268b4b6c2fcc3b2baf6b8436ebaf2
+Title: [Clinicopathological analysis of primary serous cavity lymphoma: a cytological diagnostic approach in a study of six cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b947f735cd2268b4b6c2fcc3b2baf6b8436ebaf2
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260623-00469', 'CorpusId': 296756335, 'PubMed': '43119373'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b846122cf9bfb01a6d4105bc4d99c042c321efe0
+Title: QVIB: Quantum Variational Information Bottleneck for Bandwidth-Constrained Point Cloud Perception
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b846122cf9bfb01a6d4105bc4d99c042c321efe0
+PDF: https://www.mecs-press.org/ijisa/ijisa-v18-n6/IJISA-V18-N6-11.pdf
+External_id: {'DOI': '10.5815/ijisa.2026.06.11', 'CorpusId': 296958956}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b75567a30f8e0bab0f5e2a705981c8c3746e79fa
+Title: BAVRIAN EARTHQUAKE of FEBRUARY 13, 2022 with ML=5.4, I0=7–8 (Armenia)
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b75567a30f8e0bab0f5e2a705981c8c3746e79fa
+PDF: https://doi.org/10.35540/1818-6254.2026.29.25
+External_id: {'DOI': '10.35540/1818-6254.2026.29.25', 'CorpusId': 297143226}
+Publication Type: ['JournalArticle', 'Review']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b6e06bfb8ef91a7a23925eae90f66217c61ef231
+Title: Da Capo: A Life in Music
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b6e06bfb8ef91a7a23925eae90f66217c61ef231
+PDF: 
+External_id: {'DOI': '10.2307/jj.45068807', 'CorpusId': 296109534}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b6bd51ef32957d81317493b1cc54f928175eb815
+Title: Building and Utilizing the Medical Quality and Safety Information Supervision Platform at Shanghai Municipal Hospital.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b6bd51ef32957d81317493b1cc54f928175eb815
+PDF: 
+External_id: {'DOI': '10.1097/PTS.0000000000001617', 'CorpusId': 297302185, 'PubMed': '43146903'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b527ae9f7deb971af62659755a95b9f8210b5cd2
+Title: From Research Cohorts to Clinical Practice: Bringing Alzheimer Disease Genetic and Biomarker Discoveries Into the Memory Clinic.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b527ae9f7deb971af62659755a95b9f8210b5cd2
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218748', 'CorpusId': 295932209, 'PubMed': '43038494'}
+Publication Type: ['JournalArticle', 'Editorial']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b5048fa4a3320c44de02403bcc267ac0bbb132b3
+Title: Teaching Video NeuroImage: Posture-Dependent Hypernasal Dysarthria With Velopharyngeal Insufficiency in Myasthenia Gravis.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b5048fa4a3320c44de02403bcc267ac0bbb132b3
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218744
+External_id: {'DOI': '10.1212/WNL.0000000000218744', 'CorpusId': 297152459, 'PubMed': '42993912'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b4d5870934ca368e233f59bc733b73b557021b95
+Title: Silence speaks volumes: Why does academia fail to articulate the truth about genocide in Gaza?
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b4d5870934ca368e233f59bc733b73b557021b95
+PDF: https://doi.org/10.51428/tsr.qedy4077
+External_id: {'DOI': '10.51428/tsr.qedy4077', 'CorpusId': 296579340}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b39051589b3b78a391e562a2f274401c503e50b7
+Title: [Congenital disorders of glycosylation associated liver diseases: a clinicopathological and molecular genetic analysis of thirteen cases].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b39051589b3b78a391e562a2f274401c503e50b7
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260407-00250', 'CorpusId': 296757624, 'PubMed': '43119368'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b2dc92540178116cee5fb347fdb12d2bca942b48
+Title: Toward Personalized Sex-Informed Management of Blood Pressure After Stroke Thrombectomy Reperfusion.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b2dc92540178116cee5fb347fdb12d2bca942b48
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218753', 'CorpusId': 295740497, 'PubMed': '43002712'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b241091b0c717f65cb141b2388a12a97597fd18c
+Title: Toward a Biology-Driven Diagnosis of Multiple Sclerosis: What the 2024 McDonald Criteria Mean for Radiologically Isolated Syndrome.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b241091b0c717f65cb141b2388a12a97597fd18c
+PDF: 
+External_id: {'DOI': '10.1212/WNL.0000000000218758', 'CorpusId': 295627783, 'PubMed': '42987242'}
+Publication Type: ['Editorial', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b1694fcd3a8a4b35e7bc7ed944d77cf1fad3d9a5
+Title: Residual-balanced transfer learning for natural convection using smart-weight transfer in physics-informed neural networks
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/b1694fcd3a8a4b35e7bc7ed944d77cf1fad3d9a5
+PDF: 
+External_id: {'DOI': '10.1108/hff-06-2026-0788', 'CorpusId': 297241898}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: b0928958c344052b585c372faed83a2e23937a1e
+Title: Everything but the Kitchen Sink
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 1
+URL: https://www.semanticscholar.org/paper/b0928958c344052b585c372faed83a2e23937a1e
+PDF: 
+External_id: {'DOI': '10.5840/adc202121096', 'CorpusId': 133040973}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: af943f2b149226f39df573eb520a4d5d305385fd
+Title: [Clinicopathological characteristics of four cases of adult-onset isolated Langerhans cell histiocytosis of center nervous system].
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/af943f2b149226f39df573eb520a4d5d305385fd
+PDF: 
+External_id: {'DOI': '10.3760/cma.j.cn112151-20260401-00234', 'CorpusId': 296757235, 'PubMed': '43119376'}
+Publication Type: ['CaseReport', 'JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: aea8ec4a07073c7ec4a4db077b079505f2c8bfd0
+Title: Primary peritoneal serous carcinoma (PPSC) treated with cytoreductive surgery (CRS) and HIPEC: a multicenter analysis from the peritoneal surface malignancies SICO (Italian Society of Surgical Oncology) Oncoteam
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/aea8ec4a07073c7ec4a4db077b079505f2c8bfd0
+PDF: 
+External_id: {'DOI': '10.1515/pp-2026-0007', 'CorpusId': 297288961}
+Publication Type: None
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: acfd82f5cdfdc18cb8586071085d5e4330126a01
+Title: Diabetic Striatopathy With Dentate Nucleus Involvement in a Child.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/acfd82f5cdfdc18cb8586071085d5e4330126a01
+PDF: https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218734
+External_id: {'DOI': '10.1212/WNL.0000000000218734', 'CorpusId': 295639758, 'PubMed': '42993915'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ac545cd24ccaaffbea59f3a534bae32c7f66936e
+Title: Optimizing Smart Agriculture with IoT-Driven Crop Recommendation, Monitoring and Resource Management System for Sustainable Cultivated Practices
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ac545cd24ccaaffbea59f3a534bae32c7f66936e
+PDF: https://www.mecs-press.org/ijitcs/ijitcs-v18-n6/IJITCS-V18-N6-7.pdf
+External_id: {'DOI': '10.5815/ijitcs.2026.06.07', 'CorpusId': 296937833}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: ac3b3046230826caa0fcdbe4268e12420e7e882c
+Title: How Empathy, Psychological Resilience, and Peer Relationships Influence Nursing Students' Prosocial Behavior: A Multicenter Longitudinal Study.
+Year: 2026
+Publication Date: 2026-12-08
+Citations: 0
+URL: https://www.semanticscholar.org/paper/ac3b3046230826caa0fcdbe4268e12420e7e882c
+PDF: 
+External_id: {'DOI': '10.3928/01484834-20261001-04', 'CorpusId': 297178517, 'PubMed': '43138651'}
+Publication Type: ['JournalArticle']
+---
+Continuation Token: PCOBLSJRB2ADACCA2GVTJTAOSQVG3PMKOGQAFC4JQO5BT33O7XN4W75AZG3NXIJQA6YAXBQA4K3Z3HKLZSKRSI7D34IARCP3MZD5PUJ5VJETIULECWRJULGJKQFEVFXGYSDLBPQ7TUDRSPA
+Paper ID: a8e6267b7d7fe912a8be8c15313af8ef34d699b6
+Traceback (most recent call last):
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\get_papers.py", line 10, in <module>
+    new_papers = get_bulk_papers(queries=[""], max_iters=2000)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\semantic_api_functions.py", line 112, in get_bulk_papers
+    print(f"Title: {title}")
+  File "C:\Users\patbe\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u03b1' in position 40: character maps to <undefined>
+Profile: default
+Opening Chromium for Google login...
+Using persistent profile: 
+C:\Users\patbe\.notebooklm\profiles\default\browser_profile
+Capturing Google cookies...
+Identifying Google account...
+Account: pbernius@nd.edu
+
+Authentication saved to: 
+C:\Users\patbe\.notebooklm\profiles\default\storage_state.json
+Found 18 notebooks
+Created: 95ead92b-4f2a-4679-af62-d2aaf1c8fc0d
+Audio saved to: pods/podcast.m4a
+Recent Papers email sent!

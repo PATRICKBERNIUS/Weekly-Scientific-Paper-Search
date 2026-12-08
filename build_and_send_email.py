@@ -1,4 +1,4 @@
-from anyio import Path
+from pathlib import Path
 from semantic_api_functions import get_top_papers
 import os
 import smtplib
