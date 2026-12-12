@@ -1,3 +1,4 @@
+from dotenv import load_dotenv
 from requests import Session
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
@@ -10,6 +11,14 @@ import pandas as pd
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 from langdetect import DetectorFactory, detect
+import shutil
+from pathlib import Path
+import pyalex
+from pyalex import Works
+
+
+
+
 
 DetectorFactory.seed = 0  
 
@@ -20,11 +29,17 @@ def is_english(text):
   except Exception:
     return False
 
+load_dotenv()
 
 
-fieldsOfStudy = os.getenv("fieldsOfStudy")
+
+
 api_key = os.getenv("SEMANTIC_API_KEY")
-queries = os.getenv("QUERY")
+response_sheet = os.getenv("RESPONSES_CSV")
+
+# pyalex api key
+pyalex.config.api_key = os.getenv("PYALEX_API")
+
 
 
 # Set up the headers with the API key
@@ -110,13 +125,13 @@ def get_bulk_papers(queries, date_range=f"{last_month.strftime("%Y-%m-%d")}:{tod
 
             print(f"Paper ID: {paper_id}")
             print(f"Title: {title}")
-            print(f"Year: {year}")
-            print(f"Publication Date: {pub_date}")
+            # print(f"Year: {year}")
+            # print(f"Publication Date: {pub_date}")
             print(f"Citations: {citations}")
-            print(f"URL: {url}")
-            print(f"PDF: {pdf}")
-            print(f"External_id: {ex_id}")
-            print(f"Publication Type: {pub_type}")
+            # print(f"URL: {url}")
+            # print(f"PDF: {pdf}")
+            # print(f"External_id: {ex_id}")
+            # print(f"Publication Type: {pub_type}")
             
             #print(f"Embedding length: {len(embedding) if embedding else 0}")
             print("---")
@@ -144,7 +159,7 @@ def get_bulk_papers(queries, date_range=f"{last_month.strftime("%Y-%m-%d")}:{tod
 
         # Check if the request was successful
         if r.status_code == 200:
-            print(json.dumps(r.json(), indent=2))
+            print("Yay")
         else:
             print(f"Error: {r.status_code}")
             print(json.dumps(r.json(), indent=2))
@@ -154,20 +169,20 @@ def get_bulk_papers(queries, date_range=f"{last_month.strftime("%Y-%m-%d")}:{tod
         time.sleep(5)
 
 
-        p = pd.DataFrame(papers)
+    p = pd.DataFrame(papers)
 
-        # drop papers with no abstract
-        p_d = p.dropna(subset="abstract")
+    # drop papers with no abstract
+    p_d = p.dropna(subset="abstract")
 
-        p_d["is_english"] =  p_d["abstract"].apply(is_english)
-
-
-        p_lang = p_d[p_d["is_english"] == True]
+    p_d["is_english"] =  p_d["abstract"].apply(is_english)
 
 
+    p_lang = p_d[p_d["is_english"] == True]
 
 
-        return p_lang
+
+
+    return p_lang
 
 
 
@@ -195,7 +210,7 @@ def get_paper_embeddings(df):
 
     for i in range(turns):
 
-        paper_ids_send = paper_ids[i*500:((i+1)*500)-1]
+        paper_ids_send = paper_ids[i*500:((i+1)*500)]
 
 
         r = http.post(
@@ -216,7 +231,9 @@ def get_paper_embeddings(df):
             print("great sucess")
             data = r.json()
             for p in data:
-                id = p.get('paperId')
+                if not p:
+                    continue
+                id = p.get('paperId') or ""
                 mask = paper_df_2['paper_id'] == id
                 embedding = (p.get('embedding') or {}).get('vector')
                 paper_df_2.loc[mask, 'embedding'] = pd.Series([embedding] * mask.sum(), index=paper_df_2[mask].index)
@@ -237,11 +254,37 @@ def get_paper_embeddings(df):
 
 
 
+def update_seeds(orig_papers):
+    # adding last weeks papers to seed dataframe before getting embeddings for new ones
+
+    previous_responses = pd.read_csv(response_sheet)
+    previous_responses["Timestamp"] = pd.to_datetime(previous_responses["Timestamp"])
+    previous_responses_sorted = previous_responses.sort_values(by="Timestamp", ascending=False).drop_duplicates(subset="paper_id").reset_index(drop=True)
+    last_week_papers = pd.read_parquet("data/top_papers_for_week.parquet").drop(columns=["Unnamed: 0", "cosine_score", "doi"], errors="ignore")
+
+    liked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Like"]["paper_id"].tolist()
+    disliked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Dislike"]["paper_id"].tolist()
+
+    prev_liked_papers = last_week_papers[last_week_papers["paper_id"].isin(liked_papers)]
+    prev_disliked_papers = last_week_papers[last_week_papers["paper_id"].isin(disliked_papers)]
+
+    new_orig_papers = pd.concat([orig_papers, prev_liked_papers], ignore_index=True)
+    new_orig_papers = new_orig_papers.drop_duplicates(subset="paper_id").reset_index(drop=True)
+    new_orig_papers.to_parquet("data/original_papers_with_embeddings.parquet", index=False)
+
+    prev_disliked_papers.drop_duplicates(subset="paper_id").reset_index(drop=True).to_csv("data/disliked_papers.csv", mode="a", header=not Path("data/disliked_papers.csv").exists(), index=False)
+
+    return new_orig_papers
+
 
 def get_top_papers(orig_papers, new_papers_with_embeddings):
 
+    
 
-    orig_papers_emb_matrix = np.vstack(orig_papers[:1]['embedding'].values)
+    new_papers_with_embeddings = new_papers_with_embeddings.dropna(subset="embedding").reset_index(drop=True)
+    orig_papers = orig_papers.dropna(subset="embedding").reset_index(drop=True)
+
+    orig_papers_emb_matrix = np.vstack(orig_papers['embedding'].tolist()).astype(np.float32)
 
     new_papers_with_embeddings["cosine_score"] = pd.Series(dtype=float)
 
@@ -250,7 +293,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
         # Compare a target embedding against all rows
         target = np.array(row.embedding).reshape(1, -1)
-        new_papers_with_embeddings.loc[i, 'cosine_score'] = cosine_similarity(target, orig_papers_emb_matrix)[0]
+        new_papers_with_embeddings.loc[i, 'cosine_score'] = float(cosine_similarity(target, orig_papers_emb_matrix)[0].max())
 
 
 
@@ -259,14 +302,48 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
     top_10 = sorted_papers[:10]
 
-    top_10["pdf"] = top_10["pdf"].replace("", pd.NA)
-    doi_urls = "https://doi.org/" + top_10["ex_id"].str.get("DOI")
-    top_10["pdf"].fillna(doi_urls)
+    # top_10["pdf"] = top_10["pdf"].replace("", pd.NA)
+    # doi_urls = "https://doi.org/" + top_10["ex_id"].str.get("DOI")
+    # top_10["pdf"] = top_10["pdf"].fillna(doi_urls).fillna(top_10["url"])
 
-    top_10.to_csv("data/top_papers_for_week.csv")
+    top_10["doi"] = top_10["ex_id"].apply(lambda x: x.get("DOI"))
 
-    new_df = pd.concat([orig_papers, top_10.drop(columns="cosine_score")])
-    new_df.to_parquet("original_papers_with_embeddings.parquet")
+
+    # empty old papers
+    target_dir = Path(r"data\uploads")
+    target_dir.mkdir(parents=True, exist_ok=True)
+
+
+    for item in target_dir.iterdir():
+        if item.is_dir() and not item.is_symlink():
+            shutil.rmtree(item)
+        else:
+            item.unlink()
+
+
+    for i, row in enumerate(top_10.itertuples()):
+
+        doi = row.doi
+
+        
+        try:
+            w = Works()[doi]
+            t = w.get("content_urls", {}).get("pdf")
+            print(t)
+            w.pdf.download(f"data/uploads/paper_{i}.pdf")
+        except Exception as e:
+            print("No PDF for this study, fall back to abstract.")
+            abstract = str(row.abstract)
+            with open(f"data/uploads/abstract_{i}.txt", "w", encoding="utf-8") as file:
+                file.write(abstract)
+            continue
+        
+        time.sleep(1)
+
+
+    top_10.to_parquet("data/top_papers_for_week.parquet")
+
+    
 
 
     return top_10
@@ -278,23 +355,5 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
 
 
-# def save_papers(top_papers, output_dir ="data"):
-
-#     file_name = "top_papers.txt"
 
 
-#     os.makedirs(output_dir, exist_ok=True)
-
-#     p = os.path.join(output_dir, file_name)
-
-
-#     with open(p, "w", encoding="utf-8") as f:
-#         f.write(top_papers)
-
-#     return p
-
-
-
-# def load_papers(path="data/top_papers.txt"):
-#     with open(path, "r", encoding="utf-8") as f:
-#         return f.read()

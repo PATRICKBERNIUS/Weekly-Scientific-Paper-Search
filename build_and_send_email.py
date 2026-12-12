@@ -1,5 +1,4 @@
 from pathlib import Path
-from semantic_api_functions import get_top_papers
 import os
 import smtplib
 from email.message import EmailMessage
@@ -10,32 +9,47 @@ import pandas as pd
 load_dotenv()
 GMAIL_ADDRESS = os.getenv("GMAIL_ADDRESS")
 GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD")
-
-
-
+GOOLGE_FORM = os.getenv("GOOGLE_FORM")
 
 
 
 def build_email():
 
-    top_papers = pd.read_csv("data/top_papers_for_week.csv")
+    top_papers = pd.read_parquet("data/top_papers_for_week.parquet")
     pod_path = Path("pods/podcast.m4a")
     with pod_path.open("rb") as f:
         pod_data = f.read()
 
+    chat_path = Path("pods/chat_summary.md")
+    with chat_path.open("r", encoding="utf-8") as f:
+        chat_data = f.read()
 
-    text = ""
+
+    html = ""
 
     for row in top_papers.itertuples():
         title = row.title
         date = row.pub_date
-        url = row.url
+        url = row.pdf
+        id = row.paper_id
+        like_link = f"{GOOLGE_FORM}?paper_id={id}&reaction=Like"
+        dislike_link = f"{GOOLGE_FORM}?paper_id={id}&reaction=Dislike"
+        
 
-        text += ("\n".join([title, date, url]) + "\n\n")
+        #text += ("\n".join([title, date, url, like_link, dislike_link]) + "\n\n")
+        html += f"""
+            <p>
+            <b>{title}</b><br>
+            {date}<br>
+            <a href="{url}">Read paper</a> |
+            <a href="{like_link}">👍 Like</a> |
+            <a href="{dislike_link}">👎 Dislike</a>
+            </p>
+            """
 
     message = f"""Here is your weekly scientific papers update update!:
 
-    {text}
+    {html}
 
     """
 
@@ -44,6 +58,7 @@ def build_email():
     msg["From"] = GMAIL_ADDRESS
     msg["To"] = GMAIL_ADDRESS
     msg.set_content(message)
+    msg.add_alternative(html, subtype="html")
 
 
     msg.add_attachment(
@@ -51,6 +66,12 @@ def build_email():
         maintype="audio",
         subtype="mpeg",
         filename=pod_path.name
+    )
+
+    msg.add_attachment(
+        chat_data,
+        subtype="markdown",
+        filename=chat_path.name
     )
 
     return msg

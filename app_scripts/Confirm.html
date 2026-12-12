@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <style>
+      body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 90vh; background: #f8f9fa; }
+      .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center; max-width: 360px; }
+      #closeBtn {
+        display: none;
+        margin-top: 20px;
+        padding: 10px 24px;
+        font-size: 15px;
+        color: white;
+        background-color: #1a73e8;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      #closeBtn:hover { background-color: #1557b0; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2 id="title">Recording your reaction...</h2>
+      <p id="subtitle">Please wait...</p>
+      <button id="closeBtn" onclick="attemptClose()">Close Tab</button>
+    </div>
+
+    <script>
+      const formParams = <?!= params ?>;
+
+      function attemptClose() {
+        window.close();
+        // If the browser blocks window.close(), update the message so the button doesn't feel broken
+        document.getElementById('subtitle').innerText = 'Your browser prevented auto-closing. You can close this tab manually (Ctrl+W or Cmd+W).';
+        document.getElementById('closeBtn').style.display = 'none';
+      }
+
+      window.onload = function() {
+        google.script.run
+          .withSuccessHandler(() => {
+            document.getElementById('title').innerText = 'Recorded: ' + (formParams.reaction || 'Done');
+            document.getElementById('subtitle').innerText = 'Your response has been saved.';
+            document.getElementById('closeBtn').style.display = 'inline-block';
+          })
+          .withFailureHandler((err) => {
+            document.getElementById('title').innerText = 'Error: ' + err.message;
+            document.getElementById('subtitle').innerText = 'Please try clicking the link again.';
+          })
+          .submitToGoogleForm(formParams);
+      };
+    </script>
+  </body>
+</html>

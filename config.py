@@ -25,3 +25,13 @@ audio_prompt = """
     Give each paper a short segment: what problem it tackles, what they did, and why it matters. Explain the intuition behind methods rather than the math.
     The main goal is for the listener to identify papers that they would be most interested in exploring deeper.
 """
+
+
+
+# short description of subjects you're interested in. Example (Generative AI, Oncology, Strength Training, etc.)
+QUERY = ["machine learning","deep learning","large language models","data science","bioinformatics","transcriptomics","single-cell RNA sequencing","genomics","computational biology", "drug discovery", "cancer research", "disease prevention", "health and wellness"]
+
+
+
+fieldsOfStudy = "Computer Science,Medicine,Chemistry,Biology,Materials Science,Physics,Psychology,Business,Economics,Philosophy,Mathematics,Engineering,Environmental Science,Agricultural and Food Sciences"
+

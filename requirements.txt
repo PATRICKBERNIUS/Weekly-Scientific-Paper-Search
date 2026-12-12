@@ -5,8 +5,8 @@ pandas
 numpy
 langdetect
 pyarrow
-jupyter
 playwright
-chromium
 notebooklm-py
 scikit-learn
+pyalex
+markdown

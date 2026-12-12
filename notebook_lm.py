@@ -1,22 +1,23 @@
-from narwhals import read_csv
 import asyncio
 from notebooklm import NotebookLMClient, AudioLength, AudioFormat
 import pandas as pd
 from config import chat_prompt, audio_prompt
+from pathlib import Path
+from urllib.request import Request, urlopen
 
-week_papers = pd.read_csv("data/top_papers_for_week.csv")
+
 
 # notebooklm login
 
 
 
-async def main(week_papers):
+async def main():
 
 
-    paper_urls = week_papers["url"].tolist()
+
 
     # Create client from saved authentication
-    async with NotebookLMClient.from_storage(r"C:\Users\patbe\.notebooklm\profiles\default\storage_state.json") as client:
+    async with NotebookLMClient.from_storage() as client:
         # List notebooks
         notebooks = await client.notebooks.list()
         print(f"Found {len(notebooks)} notebooks")
@@ -26,10 +27,19 @@ async def main(week_papers):
         print(f"Created: {nb.id}")
 
         # Add sources
-        await client.sources.add_urls_batch(nb.id, paper_urls)
+
+        for file in Path("data/uploads/").iterdir():
+            print(f"Adding {file} to noteboook.")
+            await client.sources.add_file(nb.id, file)
+
         
         # Ask a question
         result = await client.chat.ask(nb.id, chat_prompt)
+        Path("pods/chat_summary.md").write_text(result.answer, encoding="utf-8")
+        print(f"Chat summary saved to pods/chat_summary.md")
+
+        
+
         #print(result.answer)
 
         # Generate a podcast
@@ -47,4 +57,4 @@ async def main(week_papers):
         print(f"Audio saved to: {output_path}")
 
 
-asyncio.run(main(week_papers))
+asyncio.run(main())

@@ -3,3 +3,9 @@
 __pycache__
 sem_schol_search.qmd
 notebooklm.qmd
+data/uploads/
+pods/
+log.txt
+data/top_papers_for_week.*
+data/disliked_papers.csv
+data/original_papers_with_embeddings.parquet

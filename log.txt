@@ -1847,3 +1847,288 @@ Found 18 notebooks
 Created: 95ead92b-4f2a-4679-af62-d2aaf1c8fc0d
 Audio saved to: pods/podcast.m4a
 Recent Papers email sent!
+Total estimated matches: 8960
+Paper ID: db32ef8552c8f2096bb80c55cd2901011f076f30
+Title: Financial Time Series: Adaptive Forecasting Frameworks
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 6da21f9299eb8195bbb3ff5af69642abea1e9104
+Title: MACHINE LEARNING FOR BIOINK DESIGN OPTIMIZATION: FROM DATA-DRIVEN FORMULATION TO AUTONOMOUS BIOFABRICATION
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: fcd1f5db91c91776b55f56ef66b5156ee73142c5
+Title: In-Context Learning with Tabular Foundation Models for Methane Emission Classification
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: f9bdf0ecb6f245012a14c7a45a752866be09d76f
+Title: Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: f2979d1c138154151a0a91caeb5b351fff08dc49
+Title: Association of the SPISE insulin-resistance index with asthma and development of a machine learning prediction model with temporal external validation in US adults: a cross-sectional analysis and prediction model study, NHANES 2009-2018
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e93d50d5b339d6200f85b6cf8c972e6679073e22
+Title: Timing of PICC insertion and chemotherapy initiation as independent predictors of PICC-related venous thrombosis in breast cancer patients
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e6fb20bcb7f9b5db3170636db977ad3ab24f66e9
+Title: Sensing Technologies and Predictive Models for Defecation Perception: A Scoping Review.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: dfdc1b6544b4e0ee0c2654b92196cd56bdecb30b
+Title: Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: df23a17f022193d8297ae592ed106ba49c0a8a5e
+Title: A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: daf1916168af89f11735bc912ea97e5bc2dd1649
+Title: Transport-protein interference as the leading candidate mechanism linking paraben exposure to papillary thyroid carcinoma
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: d4eddf92ba0e1036687076f0a58bf06f80d19a48
+Title: Ternary stabilization of lateritic soil using cement, lime, and rice husk ash: performance evaluation, design optimization, and machine learning modeling
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: d3e912415b20e63cbe2fb5dc015107a14ff86ebc
+Title: An End-to-End Pipeline for CAE Surrogates: Out-of-Distribution Detection, Uncertainty Quantification and Transfer Learning on SimJEB and DeepJEB
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: b7755e52b320cf16057fc5c88fbc67b662291d7f
+Title: LSP1 in spinal cord injury: acute inflammation-related biomarker and potential therapeutic target.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: b239d489631594cf83698af25f6f110cace5c652
+Title: Fast and Physically Validated Fourier Neural Operator Surrogate for Skyrmion Breathing Dynamics
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: af00de6dac18a9e9e8dcb52ad466a49392d5f986
+Title: Development and validation of a prognosis prediction model for gastric cancer based on pathological and serological characteristics
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: acd889b1ccb9a0a01be947126089ac50e7e77099
+Title: Accurate and interpretable soil liquefaction prediction based on hybrid explainable machine learning model and GUI deployment
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: ac545cd24ccaaffbea59f3a534bae32c7f66936e
+Title: Optimizing Smart Agriculture with IoT-Driven Crop Recommendation, Monitoring and Resource Management System for Sustainable Cultivated Practices
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 9ec222948eb440852c78dae1cb0099bdd0fffca4
+Title: Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 991d4364af9de3675546bf55b436d45333969fa7
+Title: Face Anti-Spoofing Using Machine Learning
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 94ba64adacddc3a48c734f75d080d24fd2d32d92
+Title: RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 9138961b5261a85c46019d7c2ed921e5f44d746d
+Title: Identification of Hypervirulent Klebsiella pneumoniae: Strengths, limitations, and interpretation of current phenotypic, molecular, functional, and genomic approaches.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 82b6d1222b9c440f7423f55e91236ca408949eb4
+Title: Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 7ef979e688f0eac9ea6927dba00733bdc0194a32
+Title: An explainable CGAN–metaheuristic framework for trustworthy predictive fault diagnosis in industrial metaverse-based digital twin systems
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 7abfed5ffdc663712dd78bdb9aafc2673fde68a5
+Title: The Intelligence Leap in Irrigation: a Systematic Comparative Review of Simulation, Optimization, and Intelligent Scheduling Approaches
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 79f13a0aee23dfae6d697e0a7789e45dafd74032
+Title: An intelligent machine learning framework for automated diabetic retinopathy severity assessment
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 78a6cc61721c0fe0bdaf902d0baae74446097c13
+Title: The Role of Gut Microbiota in Therapeutics and Diagnostics of Autism Spectrum Disorder: A Systematic Review and Meta-analysis.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 75b13e768d256af04b48bc6c7b005e5bfd7b0b81
+Title: MicroRNAs as non-invasive biomarkers in Alzheimer’s disease: advances toward precision diagnostics
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 60a4f0d32eee2a98c9e3ad358c94873384b9da7d
+Title: Machine Learning for Symptom-based Identification of Honey Bee (Apis mellifera) Diseases: A Comparative Analysis of Models
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 5fc03dc03bf1e385bcdb9de9ec9f27266b6c2448
+Title: Combining Machine Learning Models and Multi-Neuroimaging Techniques to Predict Outcomes of Mild Traumatic Brain Injury With Postconcussion Syndrome: A Scoping Review.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 5e893ebed012ea966a5d9036c65348840680e546
+Title: Evaluating Age-Related Motor System Changes Using Gait as a Functionally Relevant Marker.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 59abe0e4c003426528f5caf935394f0a8915a0ea
+Title: From optimization to spatial generalization: a robust and explainable machine-learning framework for landslide susceptibility mapping
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 56b1e2c87f055fc61ea38e0a253aabbb30a60785
+Title: D-Mapper: A Diffusion-based Framework for Aligning Assignment and Optimization Spaces in Integer Program Solution Generation
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 54abafa1b1e036a9af8a9cf8ab0819eda3ef4b49
+Title: A Cryptographically Accountable AI Framework for Drift-Resilient Intrusion Detection and Trust Validated Mitigation in Cloud Services
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 50eb1e69e722b92d658e6bd2eeefedb4480b54b9
+Title: PyLowThermHe: An integrated Python platform for low-temperature thermochronology data management, analysis, and machine learning
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 484a52a92c35ac7b28956fc2c39af527f5ad005a
+Title: ArcFace ConvNeXt Framework for Automatic Cocoon Quality Grading in Sericulture
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 35a589c86a3fa512daa69c5d726e6469ef7365e5
+Title: Computational approaches for gene regulatory network inference from plant transcriptomics data.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 3210f2fffda741b6c17bba17f0f9c5df3415af2d
+Title: Confectionery stability: moisture mobility and physical state and network structure.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 310faab295aa673a5eb4f6f46edbd5cd24605cc9
+Title: Statistical and One-Class SVM-Based Anomaly Detection in Free-Space Optical Satellite–Terrestrial Communication
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 0516c409befbbdec07893ea28b0b7ad32eb21c0e
+Title: Scalable Estimation and Inference for Feature-Distributed High-Dimensional Data
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: 00e0731afb2243ec3e6b85a03911dd6e3fd3a89d
+Title: Coping capability and project success: a machine learning and SHAP analysis of project resilience, organisational agility and high-performance work practice
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: feadfd64deafa3b96759f5c1a451d2321b12f6c3
+Title: Predictive Models for Prolonged Postoperative Ileus After Colorectal Cancer Surgery: A Systematic Review.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: fe5ecf89071b58973937a934e3bcf8945625f2dc
+Title: Paradigm Shift in Biodegradable Metals: Machine-Learning-Empowered Rational Design of Biomedical Zn-Li Alloys.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: fd3aebfb44d57cf4f614dd503f61732f8c87d77b
+Title: Generalizability and impact of machine-learned antibiotic treatment rules for children with watery diarrhea in low-resource settings
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: f26133fcedb5fae3ec077bddd35ed2f352e05f63
+Title: Improving injury severity prediction with limited data: a comparative study of hybrid ML-DL approaches and augmentation techniques.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: f145b24b2fdd5b040c42dce185c4ee0ac27f5e33
+Title: Steel and alkali-resistant glass fiber reinforced concrete: experimental strength comparison and leakage-controlled machine learning prediction of compressive strength
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: efa0893deb05fa8791eb37ab9ac35a239d6526fd
+Title: Integrating supervised and unsupervised machine learning for behavior segmentation reveals latent frailty signatures and improves aging clocks in isogenic and outbred mice.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: ef4b9fd1d7913e73eb99bf3142edf3105b5d2ea7
+Title: From Network Flows to Memory Dumps: Advancing Hybrid Deep Learning for Fileless Malware Detection
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: eb12f831ae8f29deff220d9eef9f5735dce6edc9
+Title: Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e7337e90b537c0b6b45bb385d1abd6167c4682fe
+Title: Relational learning on databases with hierarchical graph neural networks
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e56763111f2681045b55d3923b315716960b8043
+Title: Diagnostic performance of different medical imaging modalities and artificial intelligence-based models in diagnosing bone metastases from prostate cancer: a systematic review and network meta-analysis of diagnostic efficacy.
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e53a0d1b3dcdb440f17f9de41d782e67168305c0
+Title: On Counterfactual Explanations and~Adversarial Examples for~Set-Valued Classifiers
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: e06b319c6fced299bfb9dfd3b4f511fdfdf2a6ff
+Title: When Explanations Change But Predictions Do Not: Unpacking Explanatory Drift in Financial AI Models
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: df174b13639c72b417e7f7c8e3bd7e3a9c54146f
+Title: Linear Response of Machine Learning Closures for Vlasov-Poisson System
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: dea49c16c88e38d4572f66175061a7e73612f0e7
+Title: Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: dcc53d8c58b5ffcb146fed9c383c30e63f987771
+Title: Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: db10aaff9e86a7340c3611285cd2443aff531bc8
+Title: Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: daa988ad720c1bf4decc05d50f728712b88a2dda
+Title: Unleashing neobank service: a hybrid framework of machine learning and text mining
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: d9d513e7a44d6469d306e5a003b9822426363053
+Title: Engineering Determinism in Quantum Zeno Photonic Gates
+---
+Continuation Token: PCOBLCJRB2ACADAAX5BDUM2AQFBP3CTRFBIBMEYHOUZ74XN45EXPOQEVW3V5CYJRUALVQAZSNY6WPLR6GN4WE4R722QEHGU3QMHOCVALUGPYVESHFPK2KFFVUJIMRUT5R5EWC6Z7RLZRRRQ
+Paper ID: d909ec1d39c7e2a75ad4f29307224e22018899fd
+Traceback (most recent call last):
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\get_papers.py", line 11, in <module>
+    new_papers = get_bulk_papers(queries=QUERY, max_iters=200)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\patbe\OneDrive\Documents\paper_project\semantic_api_functions.py", line 115, in get_bulk_papers
+    print(f"Title: {title}")
+  File "C:\Users\patbe\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u03b5' in position 73: character maps to <undefined>
+Profile: default
+Opening Chromium for Google login...
+Using persistent profile: 
+C:\Users\patbe\.notebooklm\profiles\default\browser_profile
+Capturing Google cookies...
+Identifying Google account...
+Account: pbernius@nd.edu
+
+Authentication saved to: 
+C:\Users\patbe\.notebooklm\profiles\default\storage_state.json
+Found 21 notebooks
+Created: e8a0dfcd-3c5b-44f3-afa9-3e34fae3be0c
+Chat summary saved to pods/chat_summary.md
+Audio saved to: pods/podcast.m4a
+Recent Papers email sent!
+C:\Users\patbe\AppData\Local\Programs\Python\Python312\python.exe: can't open file 'C:\\Users\\patbe\\OneDrive\\Documents\\paper_project\\get_papers.py': [Errno 2] No such file or directory
+Profile: default
+Opening Chromium for Google login...
+Using persistent profile: 
+C:\Users\patbe\.notebooklm\profiles\default\browser_profile
+Capturing Google cookies...
+Identifying Google account...
+Account: pbernius@nd.edu
+
+Authentication saved to: 
+C:\Users\patbe\.notebooklm\profiles\default\storage_state.json
+Found 23 notebooks
+Created: e968cf5a-aa90-40b9-b282-fecee32a4675
+Adding data\uploads\abstract_4.txt to noteboook.
+Adding data\uploads\abstract_6.txt to noteboook.
+Adding data\uploads\abstract_7.txt to noteboook.
+Adding data\uploads\abstract_8.txt to noteboook.
+Adding data\uploads\paper_0.pdf to noteboook.
+Adding data\uploads\paper_1.pdf to noteboook.
+Adding data\uploads\paper_2.pdf to noteboook.
+Adding data\uploads\paper_3.pdf to noteboook.
+Adding data\uploads\paper_5.pdf to noteboook.
+Adding data\uploads\paper_9.pdf to noteboook.
+Chat summary saved to pods/chat_summary.md
+Audio saved to: pods/podcast.m4a
+Recent Papers email sent!
