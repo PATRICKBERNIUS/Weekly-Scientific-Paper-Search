@@ -257,24 +257,28 @@ def get_paper_embeddings(df):
 def update_seeds(orig_papers):
     # adding last weeks papers to seed dataframe before getting embeddings for new ones
 
-    previous_responses = pd.read_csv(response_sheet)
-    previous_responses["Timestamp"] = pd.to_datetime(previous_responses["Timestamp"])
-    previous_responses_sorted = previous_responses.sort_values(by="Timestamp", ascending=False).drop_duplicates(subset="paper_id").reset_index(drop=True)
-    last_week_papers = pd.read_parquet("data/top_papers_for_week.parquet").drop(columns=["Unnamed: 0", "cosine_score", "doi"], errors="ignore")
+    if Path("data/top_papers_for_week.parquet").exists():
 
-    liked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Like"]["paper_id"].tolist()
-    disliked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Dislike"]["paper_id"].tolist()
+        previous_responses = pd.read_csv(response_sheet)
+        previous_responses["Timestamp"] = pd.to_datetime(previous_responses["Timestamp"])
+        previous_responses_sorted = previous_responses.sort_values(by="Timestamp", ascending=False).drop_duplicates(subset="paper_id").reset_index(drop=True)
+        last_week_papers = pd.read_parquet("data/top_papers_for_week.parquet").drop(columns=["Unnamed: 0", "cosine_score", "doi"], errors="ignore")
 
-    prev_liked_papers = last_week_papers[last_week_papers["paper_id"].isin(liked_papers)]
-    prev_disliked_papers = last_week_papers[last_week_papers["paper_id"].isin(disliked_papers)]
+        liked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Like"]["paper_id"].tolist()
+        disliked_papers = previous_responses_sorted[previous_responses_sorted["response"] == "Dislike"]["paper_id"].tolist()
 
-    new_orig_papers = pd.concat([orig_papers, prev_liked_papers], ignore_index=True)
-    new_orig_papers = new_orig_papers.drop_duplicates(subset="paper_id").reset_index(drop=True)
-    new_orig_papers.to_parquet("data/original_papers_with_embeddings.parquet", index=False)
+        prev_liked_papers = last_week_papers[last_week_papers["paper_id"].isin(liked_papers)]
+        prev_disliked_papers = last_week_papers[last_week_papers["paper_id"].isin(disliked_papers)]
 
-    prev_disliked_papers.drop_duplicates(subset="paper_id").reset_index(drop=True).to_csv("data/disliked_papers.csv", mode="a", header=not Path("data/disliked_papers.csv").exists(), index=False)
+        new_orig_papers = pd.concat([orig_papers, prev_liked_papers], ignore_index=True)
+        new_orig_papers = new_orig_papers.drop_duplicates(subset="paper_id").reset_index(drop=True)
+        new_orig_papers.to_parquet("data/original_papers_with_embeddings.parquet", index=False)
 
-    return new_orig_papers
+        prev_disliked_papers.drop_duplicates(subset="paper_id").reset_index(drop=True).to_csv("data/disliked_papers.csv", mode="a", header=not Path("data/disliked_papers.csv").exists(), index=False)
+
+        return new_orig_papers
+    else:
+        return orig_papers
 
 
 def get_top_papers(orig_papers, new_papers_with_embeddings):
@@ -296,7 +300,8 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
         new_papers_with_embeddings.loc[i, 'cosine_score'] = float(cosine_similarity(target, orig_papers_emb_matrix)[0].max())
 
 
-
+    original_paper_ids = set(orig_papers["paper_id"])
+    new_papers_with_embeddings = new_papers_with_embeddings[~new_papers_with_embeddings["paper_id"].isin(original_paper_ids)]
 
     sorted_papers = new_papers_with_embeddings.sort_values(by="cosine_score", ascending=False)
 
@@ -310,7 +315,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
 
     # empty old papers
-    target_dir = Path(r"data\uploads")
+    target_dir = Path("data/uploads")
     target_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -324,17 +329,18 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
     for i, row in enumerate(top_10.itertuples()):
 
         doi = row.doi
+        title = row.title
 
         
         try:
             w = Works()[doi]
             t = w.get("content_urls", {}).get("pdf")
             print(t)
-            w.pdf.download(f"data/uploads/paper_{i}.pdf")
+            w.pdf.download(f"data/uploads/paper_{title}.pdf")
         except Exception as e:
             print("No PDF for this study, fall back to abstract.")
             abstract = str(row.abstract)
-            with open(f"data/uploads/abstract_{i}.txt", "w", encoding="utf-8") as file:
+            with open(f"data/uploads/abstract_{title}.txt", "w", encoding="utf-8") as file:
                 file.write(abstract)
             continue
         

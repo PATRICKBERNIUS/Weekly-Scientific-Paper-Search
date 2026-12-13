@@ -1,3 +1,5 @@
+//I had Gemeni generate this sorry :(
+
 function doGet(e) {
   const template = HtmlService.createTemplateFromFile('Confirm');
   template.params = JSON.stringify(e.parameter || {});

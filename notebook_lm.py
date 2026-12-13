@@ -1,9 +1,12 @@
 import asyncio
 from notebooklm import NotebookLMClient, AudioLength, AudioFormat
-import pandas as pd
 from config import chat_prompt, audio_prompt
 from pathlib import Path
-from urllib.request import Request, urlopen
+from datetime import date, datetime
+from dateutil.relativedelta import relativedelta
+
+today = date.today()
+month_ago = today - relativedelta(months=1)
 
 
 
@@ -21,6 +24,13 @@ async def main():
         # List notebooks
         notebooks = await client.notebooks.list()
         print(f"Found {len(notebooks)} notebooks")
+        # remove notebooks older than a month
+        for notebook in notebooks:
+            print(notebook.created_at.date())
+            if notebook.title == "Weekly Scientific Papers Update" and notebook.created_at.date() < month_ago:
+                await client.notebooks.delete(notebook.id)
+                
+                
 
         # Create a new notebook
         nb = await client.notebooks.create("Weekly Scientific Papers Update")

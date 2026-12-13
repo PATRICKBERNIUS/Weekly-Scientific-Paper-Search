@@ -9,7 +9,7 @@ import pandas as pd
 load_dotenv()
 GMAIL_ADDRESS = os.getenv("GMAIL_ADDRESS")
 GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD")
-GOOLGE_FORM = os.getenv("GOOGLE_FORM")
+REACTION_URL = os.getenv("REACTION_URL")
 
 
 
@@ -30,10 +30,10 @@ def build_email():
     for row in top_papers.itertuples():
         title = row.title
         date = row.pub_date
-        url = row.pdf
+        url = row.url
         id = row.paper_id
-        like_link = f"{GOOLGE_FORM}?paper_id={id}&reaction=Like"
-        dislike_link = f"{GOOLGE_FORM}?paper_id={id}&reaction=Dislike"
+        like_link = f"{REACTION_URL}?paper_id={id}&reaction=Like"
+        dislike_link = f"{REACTION_URL}?paper_id={id}&reaction=Dislike"
         
 
         #text += ("\n".join([title, date, url, like_link, dislike_link]) + "\n\n")

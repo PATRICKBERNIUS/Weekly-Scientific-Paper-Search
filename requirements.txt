@@ -9,4 +9,3 @@ playwright
 notebooklm-py
 scikit-learn
 pyalex
-markdown
