@@ -1,3 +1,4 @@
+from torch.utils._import_utils import dill_available
 from dotenv import load_dotenv
 from requests import Session
 from requests.adapters import HTTPAdapter
@@ -288,7 +289,10 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
     new_papers_with_embeddings = new_papers_with_embeddings.dropna(subset="embedding").reset_index(drop=True)
     orig_papers = orig_papers.dropna(subset="embedding").reset_index(drop=True)
-    disliked_papers = pd.read_csv("data/disliked_papers.csv")
+    if Path("data/disliked_papers.csv").exists():
+        disliked_papers = pd.read_csv("data/disliked_papers.csv")
+    else:
+        disliked_papers = pd.DataFrame(columns=["paper_id"])
 
     orig_papers_emb_matrix = np.vstack(orig_papers['embedding'].tolist()).astype(np.float32)
 
