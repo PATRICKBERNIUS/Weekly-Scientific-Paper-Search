@@ -277,6 +277,7 @@ def update_seeds(orig_papers):
         prev_disliked_papers.drop_duplicates(subset="paper_id").reset_index(drop=True).to_csv("data/disliked_papers.csv", mode="a", header=not Path("data/disliked_papers.csv").exists(), index=False)
 
         return new_orig_papers
+
     else:
         return orig_papers
 
@@ -287,6 +288,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
     new_papers_with_embeddings = new_papers_with_embeddings.dropna(subset="embedding").reset_index(drop=True)
     orig_papers = orig_papers.dropna(subset="embedding").reset_index(drop=True)
+    disliked_papers = pd.read_csv("data/disliked_papers.csv")
 
     orig_papers_emb_matrix = np.vstack(orig_papers['embedding'].tolist()).astype(np.float32)
 
@@ -300,8 +302,10 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
         new_papers_with_embeddings.loc[i, 'cosine_score'] = float(cosine_similarity(target, orig_papers_emb_matrix)[0].max())
 
 
-    original_paper_ids = set(orig_papers["paper_id"])
-    new_papers_with_embeddings = new_papers_with_embeddings[~new_papers_with_embeddings["paper_id"].isin(original_paper_ids)]
+    excluded_ids = set(orig_papers["paper_id"]) | set(disliked_papers["paper_id"])
+    new_papers_with_embeddings = new_papers_with_embeddings[
+        ~new_papers_with_embeddings["paper_id"].isin(excluded_ids)
+        ].copy()
 
     sorted_papers = new_papers_with_embeddings.sort_values(by="cosine_score", ascending=False)
 
@@ -329,7 +333,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
     for i, row in enumerate(top_10.itertuples()):
 
         doi = row.doi
-        title = row.title
+        title = "".join(c for c in row.title if c.isalnum() or c == " ")[:80]
 
         
         try:

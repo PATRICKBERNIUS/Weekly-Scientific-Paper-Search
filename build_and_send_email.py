@@ -64,7 +64,7 @@ def build_email():
     msg.add_attachment(
         pod_data,
         maintype="audio",
-        subtype="mpeg",
+        subtype="mp4",
         filename=pod_path.name
     )
 
