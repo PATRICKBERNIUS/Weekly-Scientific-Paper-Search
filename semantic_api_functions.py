@@ -313,7 +313,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
     sorted_papers = new_papers_with_embeddings.sort_values(by="cosine_score", ascending=False)
 
-    top_10 = sorted_papers.groupby("query", sort=False).head(1).head(10)
+    top_10 = sorted_papers.groupby("query", sort=False).head(2).head(10)
 
     # top_10["pdf"] = top_10["pdf"].replace("", pd.NA)
     # doi_urls = "https://doi.org/" + top_10["ex_id"].str.get("DOI")

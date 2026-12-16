@@ -21,15 +21,15 @@ chat_prompt = """
 
 
 audio_prompt = """
-    This is a weekly research roundup for a listener with a data science and ML background who's curious about bioinformatics and other intersting topics. 
+    This is a weekly research roundup for a listener with a data science and ML background who's curious about machine learning, computer science, bioinformatics and other intersting topics. 
     Give each paper a short segment: what problem it tackles, what they did, and why it matters. Explain the intuition behind methods rather than the math.
-    The main goal is for the listener to identify papers that they would be most interested in exploring deeper.
+    The main goal is for the listener to identify papers that they would be most interested in exploring deeper. You don't have to tie all the papers together, tackle them seperately.
 """
 
 
 
 # short description of subjects you're interested in. Example (Generative AI, Oncology, Strength Training, etc.)
-QUERY = ["machine learning","deep learning","large language models","data science","bioinformatics","computational biology", "drug discovery", "cancer research", "disease prevention", "health and wellness"]
+QUERY = ["machine learning","deep learning","computer science","large language models","data science","bioinformatics","computational biology", "drug discovery", "cancer research", "disease prevention", "health and wellness", "quantum computing"]
 
 
 
