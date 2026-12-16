@@ -1,4 +1,3 @@
-from torch.utils._import_utils import dill_available
 from dotenv import load_dotenv
 from requests import Session
 from requests.adapters import HTTPAdapter
@@ -147,7 +146,8 @@ def get_bulk_papers(queries, date_range=f"{last_month.strftime("%Y-%m-%d")}:{tod
                 "pdf": pdf,
                 "ex_id": ex_id,
                 "publication_type": pub_type,
-                "abstract": abstract
+                "abstract": abstract,
+                "query" : query
             })
 
             # Handle continuation token if there are more results to fetch
@@ -313,7 +313,7 @@ def get_top_papers(orig_papers, new_papers_with_embeddings):
 
     sorted_papers = new_papers_with_embeddings.sort_values(by="cosine_score", ascending=False)
 
-    top_10 = sorted_papers[:10]
+    top_10 = sorted_papers.groupby("query", sort=False).head(1).head(10)
 
     # top_10["pdf"] = top_10["pdf"].replace("", pd.NA)
     # doi_urls = "https://doi.org/" + top_10["ex_id"].str.get("DOI")

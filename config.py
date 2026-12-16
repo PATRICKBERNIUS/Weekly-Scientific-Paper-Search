@@ -29,7 +29,7 @@ audio_prompt = """
 
 
 # short description of subjects you're interested in. Example (Generative AI, Oncology, Strength Training, etc.)
-QUERY = ["machine learning","deep learning","large language models","data science","bioinformatics","transcriptomics","single-cell RNA sequencing","genomics","computational biology", "drug discovery", "cancer research", "disease prevention", "health and wellness"]
+QUERY = ["machine learning","deep learning","large language models","data science","bioinformatics","computational biology", "drug discovery", "cancer research", "disease prevention", "health and wellness"]
 
 
 
