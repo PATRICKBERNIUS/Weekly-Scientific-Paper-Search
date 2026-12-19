@@ -4,6 +4,8 @@
 
 A personal research digest that runs once a week, finds new scientific papers related to your interests, and emails them to you along with an AI-written summary and a podcast-style audio overview.
 
+
+
 ## How it works
 
 1. **Find papers.** The [Semantic Scholar API](https://www.semanticscholar.org/product/api) is searched for recent papers matching a list of topics you choose.
@@ -25,6 +27,9 @@ A personal research digest that runs once a week, finds new scientific papers re
 - **A Google account** for NotebookLM and the Google Sheet that stores your likes/dislikes
 
 ## Setup
+
+
+Click Use this template to create your own copy, then follow the steps below.
 
 ### 1. Clone the repo and install dependencies
 
